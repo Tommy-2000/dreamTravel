@@ -1,10 +1,10 @@
 import 'dart:async';
 
 import 'package:dreamtravel/data/booking_data.dart';
+import 'package:dreamtravel/data/cruise_booking_data.dart';
 import 'package:dreamtravel/data/flight_boarding_data.dart';
 import 'package:dreamtravel/data/hotel_booking_data.dart';
 import 'package:dreamtravel/data/sample_data/sample_booking_data.dart';
-import 'package:dreamtravel/data/tour_booking_data.dart';
 import 'package:dreamtravel/data/travel_data.dart';
 import 'package:dreamtravel/logic/api/api_provider.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -101,11 +101,11 @@ class BookingDataRepository {
     return futureResponse.data;
   }
 
-  FutureOr<BookingData> getBookingDataByTourBookingData(
-    TourBookingData tourBookingData,
+  FutureOr<BookingData> getBookingDataByCruiseBookingData(
+      CruiseBookingData cruiseBookingData,
   ) async {
     final futureResponse = await _apiProvider.getRequest(
-      apiEndpoint: "$springTestApi/bookings/query=$tourBookingData",
+      apiEndpoint: "$springTestApi/bookings/query=$cruiseBookingData",
     );
     return futureResponse.data;
   }

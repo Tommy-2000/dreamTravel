@@ -1,9 +1,9 @@
 import 'dart:async';
 
 import 'package:dreamtravel/data/booking_data.dart';
+import 'package:dreamtravel/data/cruise_booking_data.dart';
 import 'package:dreamtravel/data/flight_boarding_data.dart';
 import 'package:dreamtravel/data/hotel_booking_data.dart';
-import 'package:dreamtravel/data/tour_booking_data.dart';
 import 'package:dreamtravel/data/travel_data.dart';
 import 'package:dreamtravel/logic/api/repositories/booking_data_repository.dart';
 import 'package:dreamtravel/state/providers/argument_providers.dart';
@@ -76,12 +76,12 @@ class BookingDataNotifier extends AsyncNotifier<BookingData> {
         .getBookingDataByHotelBookingData(hotelBookingData);
   }
 
-  FutureOr<BookingData> getBookingDataByTourBookingData(
-    TourBookingData tourBookingData,
+  FutureOr<BookingData> getBookingDataByCruiseBookingData(
+    CruiseBookingData cruiseBookingData,
   ) async {
     return ref
         .read(bookingDataRepositoryProvider)
-        .getBookingDataByTourBookingData(tourBookingData);
+        .getBookingDataByCruiseBookingData(cruiseBookingData);
   }
 
   @override

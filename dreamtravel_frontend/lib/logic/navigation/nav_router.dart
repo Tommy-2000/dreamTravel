@@ -124,7 +124,7 @@ final navRouter = Provider.autoDispose((ref) {
         '/bookings',
         '/bookings/flights',
         '/bookings/hotels',
-        '/bookings/tours',
+        '/bookings/cruise',
         '/search',
         '/diary',
         '/user',

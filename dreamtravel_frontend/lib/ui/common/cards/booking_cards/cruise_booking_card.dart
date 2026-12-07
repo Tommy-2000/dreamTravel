@@ -1,15 +1,15 @@
-import 'package:dreamtravel/data/tour_booking_data.dart';
+import 'package:dreamtravel/data/cruise_booking_data.dart';
 import 'package:dreamtravel/ui/common/cards/text_card.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 
-class TourBookingCard extends StatelessWidget {
-  final TourBookingData tourBookingData;
+class CruiseBookingCard extends StatelessWidget {
+  final CruiseBookingData cruiseBookingData;
   final bool appIsLandscape;
 
-  const TourBookingCard({
+  const CruiseBookingCard({
     super.key,
-    required this.tourBookingData,
+    required this.cruiseBookingData,
     required this.appIsLandscape,
   });
 
@@ -26,7 +26,7 @@ class TourBookingCard extends StatelessWidget {
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 TextCard(
-                  data: tourBookingData.tourBookingNumber.toString(),
+                  data: cruiseBookingData.cruiseBookingNumber.toString(),
                   fontSize: appIsLandscape ? 20 : 15,
                   fontWeight: FontWeight.bold,
                   fontStyle: GoogleFonts.montserrat().fontStyle,
@@ -38,7 +38,7 @@ class TourBookingCard extends StatelessWidget {
                   textOverflow: TextOverflow.fade,
                 ),
                 TextCard(
-                  data: tourBookingData.tourStartTime.toIso8601String(),
+                  data: cruiseBookingData.cruiseDepartureTime.toIso8601String(),
                   fontSize: appIsLandscape ? 20 : 15,
                   fontWeight: FontWeight.bold,
                   fontStyle: GoogleFonts.montserrat().fontStyle,
@@ -50,7 +50,7 @@ class TourBookingCard extends StatelessWidget {
                   textOverflow: TextOverflow.fade,
                 ),
                 TextCard(
-                  data: tourBookingData.tourEndTime.toIso8601String(),
+                  data: cruiseBookingData.cruiseArrivalTime.toIso8601String(),
                   fontSize: appIsLandscape ? 20 : 15,
                   fontWeight: FontWeight.bold,
                   fontStyle: GoogleFonts.montserrat().fontStyle,
@@ -64,7 +64,7 @@ class TourBookingCard extends StatelessWidget {
               ],
             ),
             TextCard(
-              data: tourBookingData.tourGroup.toString(),
+              data: cruiseBookingData.cruiseModelNumber.toString(),
               fontSize: appIsLandscape ? 15 : 10,
               fontWeight: FontWeight.normal,
               fontStyle: GoogleFonts.montserrat().fontStyle,
@@ -76,7 +76,7 @@ class TourBookingCard extends StatelessWidget {
               textOverflow: TextOverflow.fade,
             ),
             TextCard(
-              data: tourBookingData.tourGuideFullName,
+              data: cruiseBookingData.cruiseLinerName,
               fontSize: appIsLandscape ? 15 : 10,
               fontWeight: FontWeight.normal,
               fontStyle: GoogleFonts.montserrat().fontStyle,
@@ -88,7 +88,7 @@ class TourBookingCard extends StatelessWidget {
               textOverflow: TextOverflow.fade,
             ),
             TextCard(
-              data: tourBookingData.tourLocation,
+              data: cruiseBookingData.cruiseDepartureLocation,
               fontSize: appIsLandscape ? 15 : 10,
               fontWeight: FontWeight.normal,
               fontStyle: GoogleFonts.montserrat().fontStyle,
@@ -100,7 +100,7 @@ class TourBookingCard extends StatelessWidget {
               textOverflow: TextOverflow.fade,
             ),
             TextCard(
-              data: tourBookingData.tourDate,
+              data: cruiseBookingData.cruiseArrivalLocation,
               fontSize: appIsLandscape ? 15 : 10,
               fontWeight: FontWeight.normal,
               fontStyle: GoogleFonts.montserrat().fontStyle,

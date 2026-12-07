@@ -87,11 +87,11 @@ class TravelDataRepository {
     return futureResponse.data;
   }
 
-  FutureOr<TravelData> getTourOnlyTravelData(
-    bool travelDataIncludesTour,
+  FutureOr<TravelData> getCruiseOnlyTravelData(
+    bool travelDataIncludesCruise,
   ) async {
     final futureResponse = await _apiProvider.getRequest(
-      apiEndpoint: "$springTestApi/travel/query=$travelDataIncludesTour",
+      apiEndpoint: "$springTestApi/travel/query=$travelDataIncludesCruise",
     );
     return futureResponse.data;
   }

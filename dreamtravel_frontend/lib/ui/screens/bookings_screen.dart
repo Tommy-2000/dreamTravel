@@ -1,17 +1,14 @@
-import 'package:dreamtravel/constants/app_values.dart';
 import 'package:dreamtravel/data/booking_data.dart';
 import 'package:dreamtravel/state/bookings_event.dart';
 import 'package:dreamtravel/state/bookings_state.dart';
-import 'package:dreamtravel/state/providers/state_providers.dart';
 import 'package:dreamtravel/ui/common/cards/booking_cards/folding_booking_card.dart';
 import 'package:dreamtravel/ui/common/cards/create_booking_card.dart';
 import 'package:dreamtravel/ui/common/slivers/sliver_header_delegate.dart';
+import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:gap/gap.dart';
-
-import 'package:flutter/material.dart';
 import 'package:flutter_staggered_grid_view/flutter_staggered_grid_view.dart';
+import 'package:gap/gap.dart';
 import 'package:google_fonts/google_fonts.dart';
 
 import '../common/responsive_render.dart';
@@ -33,7 +30,7 @@ class _BookingsScreenState extends ConsumerState<BookingsScreen> {
 
   bool showFlightBookings = false;
   bool showHotelBookings = false;
-  bool showTourBookings = false;
+  bool showCruiseBookings = false;
 
   SliverPersistentHeader paintSliverHeader(String sliverHeaderText) {
     return SliverPersistentHeader(
@@ -93,7 +90,7 @@ class _BookingsScreenState extends ConsumerState<BookingsScreen> {
       addAutomaticKeepAlives: false,
       addRepaintBoundaries: false,
       (context, index) {
-        return renderBookingCard(bookingDataList, index);
+        return renderBookingCard(bookingDataList, 1); //
       },
       childCount: bookingDataList.length,
     );
@@ -106,8 +103,8 @@ class _BookingsScreenState extends ConsumerState<BookingsScreen> {
           bookingDataList[renderIndex].travelData.travelDataIncludesFlight,
       bookingIncludesHotel:
           bookingDataList[renderIndex].travelData.travelDataIncludesHotel,
-      bookingIncludesTour:
-          bookingDataList[renderIndex].travelData.travelDataIncludesTour,
+      bookingIncludesCruise:
+          bookingDataList[renderIndex].travelData.travelDataIncludesCruise,
       isAppLandscape: false,
     );
   }
@@ -128,9 +125,14 @@ class _BookingsScreenState extends ConsumerState<BookingsScreen> {
 
   SliverQuiltedGridDelegate paintLandscapeQuiltedGridDelegate() {
     return SliverQuiltedGridDelegate(
-      crossAxisCount: 48,
+      crossAxisCount: 64,
       repeatPattern: QuiltedGridRepeatPattern.same,
       pattern: [
+        QuiltedGridTile(32, 16),
+        QuiltedGridTile(32, 16),
+        QuiltedGridTile(32, 16),
+        QuiltedGridTile(32, 16),
+        QuiltedGridTile(32, 16),
         QuiltedGridTile(32, 16),
         QuiltedGridTile(32, 16),
         QuiltedGridTile(32, 16),
@@ -143,7 +145,7 @@ class _BookingsScreenState extends ConsumerState<BookingsScreen> {
     super.initState();
     showFlightBookings = true;
     showHotelBookings = false;
-    showTourBookings = false;
+    showCruiseBookings = false;
     _bookingsScrollController = ScrollController();
   }
 

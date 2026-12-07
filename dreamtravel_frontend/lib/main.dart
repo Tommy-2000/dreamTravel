@@ -11,20 +11,20 @@ Future<void> main() async {
   try {
     // Ensure that all Flutter bindings are initialized and that accessibility tools are enabled
     WidgetsFlutterBinding.ensureInitialized().ensureSemantics();
-
-    // Set the Url path strategy if the app is running in Web mode
-    if (kIsWeb) {
-      usePathUrlStrategy();
-    }
   } catch (e, st) {
     log(e.toString(), stackTrace: st);
   }
-
-  // Run the Flutter app and render the RootApp
-  runApp(ProviderScope(child: RootApp()));
 
   // Check image caching with network when in Debug mode
   if (kDebugMode) {
     CachedNetworkImage.logLevel = CacheManagerLogLevel.debug;
   }
+
+  // Set the Url path strategy if the app is running in Web mode
+  if (kIsWeb) {
+    usePathUrlStrategy();
+  }
+
+  // Run the Flutter app and render the RootApp
+  runApp(ProviderScope(child: RootApp()));
 }
