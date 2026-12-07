@@ -23,9 +23,9 @@ _BookingData _$BookingDataFromJson(Map<String, dynamic> json) => _BookingData(
           ?.map((e) => HotelBookingData.fromJson(e as Map<String, dynamic>))
           .toList() ??
       const [],
-  tourBookingData:
-      (json['tourBookingData'] as List<dynamic>?)
-          ?.map((e) => TourBookingData.fromJson(e as Map<String, dynamic>))
+  cruiseBookingData:
+      (json['cruiseBookingData'] as List<dynamic>?)
+          ?.map((e) => CruiseBookingData.fromJson(e as Map<String, dynamic>))
           .toList() ??
       const [],
 );
@@ -40,5 +40,5 @@ Map<String, dynamic> _$BookingDataToJson(_BookingData instance) =>
       'travelData': instance.travelData,
       'flightBoardingData': instance.flightBoardingData,
       'hotelBookingData': instance.hotelBookingData,
-      'tourBookingData': instance.tourBookingData,
+      'cruiseBookingData': instance.cruiseBookingData,
     };

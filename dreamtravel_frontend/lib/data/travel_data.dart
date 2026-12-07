@@ -1,7 +1,6 @@
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 part 'travel_data.freezed.dart';
-
 part 'travel_data.g.dart';
 
 @freezed
@@ -19,7 +18,7 @@ abstract class TravelData with _$TravelData {
     required double travelTotalCost,
     required bool travelDataIncludesFlight,
     required bool travelDataIncludesHotel,
-    required bool travelDataIncludesTour,
+    required bool travelDataIncludesCruise,
   }) = _TravelData;
 
   factory TravelData.fromJson(Map<String, dynamic> json) =>

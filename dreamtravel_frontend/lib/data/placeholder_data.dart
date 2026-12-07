@@ -12,7 +12,7 @@ final travelDataPlaceholder = TravelData(travelId: "123",
     travelTotalCost: 1000.0,
     travelDataIncludesFlight: false,
     travelDataIncludesHotel: false,
-    travelDataIncludesTour: false);
+    travelDataIncludesCruise: false);
 
 
 final bookingDataPlaceholder = BookingData(bookingId: "321",
@@ -23,4 +23,4 @@ final bookingDataPlaceholder = BookingData(bookingId: "321",
     travelData: travelDataPlaceholder,
     flightBoardingData: [],
     hotelBookingData: [],
-    tourBookingData: []);
+    cruiseBookingData: []);
