@@ -8,7 +8,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../ui/common/navigation/nav_screen_model.dart';
-import '../../ui/root/parent_scaffold.dart';
+import '../../ui/root/nav_scaffold.dart';
 
 final navRouter = Provider.autoDispose((ref) {
   final router = GoRouter(
@@ -20,7 +20,7 @@ final navRouter = Provider.autoDispose((ref) {
       // So that the parent pages are connected to the BottomNavBar and NavRail in the ParentScaffold
       StatefulShellRoute.indexedStack(
         builder: (context, state, navShell) =>
-            ParentScaffold(navigationShell: navShell),
+            NavScaffold(navigationShell: navShell),
         branches: [
           StatefulShellBranch(
             routes: [

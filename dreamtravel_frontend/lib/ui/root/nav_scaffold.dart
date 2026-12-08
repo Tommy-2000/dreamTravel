@@ -1,21 +1,19 @@
 import 'package:dreamtravel/ui/common/navigation/bottom_nav_bar_scaffold.dart';
 import 'package:dreamtravel/ui/common/navigation/nav_rail_scaffold.dart';
-import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter/src/services/mouse_tracking.dart';
 import 'package:go_router/go_router.dart';
 
-class ParentScaffold extends StatefulWidget {
-  const ParentScaffold({Key? key, required this.navigationShell})
-    : super(key: key ?? const ValueKey("ParentScaffold"));
+class NavScaffold extends StatefulWidget {
+  const NavScaffold({Key? key, required this.navigationShell})
+    : super(key: key ?? const ValueKey("NavScaffold"));
 
   final StatefulNavigationShell navigationShell;
 
   @override
-  State<ParentScaffold> createState() => _ParentScaffoldState();
+  State<NavScaffold> createState() => _NavScaffoldState();
 }
 
-class _ParentScaffoldState extends State<ParentScaffold> {
+class _NavScaffoldState extends State<NavScaffold> {
   bool landscapeWindow = false;
 
   @override
@@ -39,14 +37,11 @@ class _ParentScaffoldState extends State<ParentScaffold> {
         extendBodyBehindAppBar: true,
         drawerBarrierDismissible: true,
         resizeToAvoidBottomInset: true,
-        body: Listener(
-          onPointerHover: _pointerListener,
-          child: Row(
-            children: [
-              Flexible(child: widget.navigationShell),
-              if (landscapeWindow) NavRailScaffold(widget.navigationShell),
-            ],
-          ),
+        body: Row(
+          children: [
+            Flexible(child: widget.navigationShell),
+            if (landscapeWindow) NavRailScaffold(widget.navigationShell),
+          ],
         ),
         bottomNavigationBar: landscapeWindow
             ? null
@@ -54,9 +49,4 @@ class _ParentScaffoldState extends State<ParentScaffold> {
       ),
     );
   }
-
-  void _pointerListener(PointerEvent pointerEvent) {
-    if (kDebugMode) {
-      print("Listening to pointer at - ${pointerEvent.position.dx}X ${pointerEvent.position.dy}Y");
-    }}
 }
