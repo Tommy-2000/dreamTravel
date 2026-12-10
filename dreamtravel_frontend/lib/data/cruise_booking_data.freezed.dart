@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'cruise_booking_data.dart';
@@ -9,6 +9,7 @@ part of 'cruise_booking_data.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -45,43 +46,57 @@ mixin _$CruiseBookingData {
 
   @override
   bool operator ==(Object other) {
+    final _this = this as CruiseBookingData;
     return identical(this, other) ||
         (other.runtimeType == runtimeType && other is CruiseBookingData &&
-            (identical(other.cruiseBookingNumber, cruiseBookingNumber) ||
-                other.cruiseBookingNumber == cruiseBookingNumber) &&
-            (identical(other.cruiseShipName, cruiseShipName) ||
-                other.cruiseShipName == cruiseShipName) &&
-            (identical(other.cruiseModelNumber, cruiseModelNumber) ||
-                other.cruiseModelNumber == cruiseModelNumber) &&
-            (identical(other.cruiseLinerName, cruiseLinerName) ||
-                other.cruiseLinerName == cruiseLinerName) &&
-            (identical(other.cruiseDepartureTime, cruiseDepartureTime) ||
-                other.cruiseDepartureTime == cruiseDepartureTime) &&
-            (identical(other.cruiseArrivalTime, cruiseArrivalTime) ||
-                other.cruiseArrivalTime == cruiseArrivalTime) && (identical(
-            other.cruiseDepartureLocation, cruiseDepartureLocation) ||
-            other.cruiseDepartureLocation == cruiseDepartureLocation) &&
-            (identical(other.cruiseArrivalLocation, cruiseArrivalLocation) ||
-                other.cruiseArrivalLocation == cruiseArrivalLocation));
+            (identical(other.cruiseBookingNumber, _this.cruiseBookingNumber) ||
+                other.cruiseBookingNumber == _this.cruiseBookingNumber) &&
+            (identical(other.cruiseShipName, _this.cruiseShipName) ||
+                other.cruiseShipName == _this.cruiseShipName) &&
+            (identical(other.cruiseModelNumber, _this.cruiseModelNumber) ||
+                other.cruiseModelNumber == _this.cruiseModelNumber) &&
+            (identical(other.cruiseLinerName, _this.cruiseLinerName) ||
+                other.cruiseLinerName == _this.cruiseLinerName) &&
+            (identical(other.cruiseDepartureTime, _this.cruiseDepartureTime) ||
+                other.cruiseDepartureTime == _this.cruiseDepartureTime) &&
+            (identical(other.cruiseArrivalTime, _this.cruiseArrivalTime) ||
+                other.cruiseArrivalTime == _this.cruiseArrivalTime) &&
+            (identical(
+                other.cruiseDepartureLocation, _this.cruiseDepartureLocation) ||
+                other.cruiseDepartureLocation ==
+                    _this.cruiseDepartureLocation) && (identical(
+            other.cruiseArrivalLocation, _this.cruiseArrivalLocation) ||
+            other.cruiseArrivalLocation == _this.cruiseArrivalLocation));
   }
 
   @JsonKey(includeFromJson: false, includeToJson: false)
   @override
-  int get hashCode =>
-      Object.hash(
-          runtimeType,
-          cruiseBookingNumber,
-          cruiseShipName,
-          cruiseModelNumber,
-          cruiseLinerName,
-          cruiseDepartureTime,
-          cruiseArrivalTime,
-          cruiseDepartureLocation,
-          cruiseArrivalLocation);
+  int get hashCode {
+    final _this = this as CruiseBookingData;
+    return Object.hash(
+        runtimeType,
+        _this.cruiseBookingNumber,
+        _this.cruiseShipName,
+        _this.cruiseModelNumber,
+        _this.cruiseLinerName,
+        _this.cruiseDepartureTime,
+        _this.cruiseArrivalTime,
+        _this.cruiseDepartureLocation,
+        _this.cruiseArrivalLocation);
+  }
 
   @override
   String toString() {
-    return 'CruiseBookingData(cruiseBookingNumber: $cruiseBookingNumber, cruiseShipName: $cruiseShipName, cruiseModelNumber: $cruiseModelNumber, cruiseLinerName: $cruiseLinerName, cruiseDepartureTime: $cruiseDepartureTime, cruiseArrivalTime: $cruiseArrivalTime, cruiseDepartureLocation: $cruiseDepartureLocation, cruiseArrivalLocation: $cruiseArrivalLocation)';
+    final _this = this as CruiseBookingData;
+    return 'CruiseBookingData(cruiseBookingNumber: ${_this
+        .cruiseBookingNumber}, cruiseShipName: ${_this
+        .cruiseShipName}, cruiseModelNumber: ${_this
+        .cruiseModelNumber}, cruiseLinerName: ${_this
+        .cruiseLinerName}, cruiseDepartureTime: ${_this
+        .cruiseDepartureTime}, cruiseArrivalTime: ${_this
+        .cruiseArrivalTime}, cruiseDepartureLocation: ${_this
+        .cruiseDepartureLocation}, cruiseArrivalLocation: ${_this
+        .cruiseArrivalLocation})';
   }
 
 
@@ -99,7 +114,6 @@ abstract mixin class $CruiseBookingDataCopyWith<$Res> {
 
 
 }
-
 /// @nodoc
 class _$CruiseBookingDataCopyWithImpl<$Res>
     implements $CruiseBookingDataCopyWith<$Res> {
@@ -114,7 +128,7 @@ class _$CruiseBookingDataCopyWithImpl<$Res>
   @override
   $Res call(
       {Object? cruiseBookingNumber = null, Object? cruiseShipName = null, Object? cruiseModelNumber = null, Object? cruiseLinerName = null, Object? cruiseDepartureTime = null, Object? cruiseArrivalTime = null, Object? cruiseDepartureLocation = null, Object? cruiseArrivalLocation = null,}) {
-    return _then(_self.copyWith(
+    return _then(CruiseBookingData(
       cruiseBookingNumber: null == cruiseBookingNumber
           ? _self.cruiseBookingNumber
           : cruiseBookingNumber // ignore: cast_nullable_to_non_nullable
@@ -299,6 +313,7 @@ extension CruiseBookingDataPatterns on CruiseBookingData {
 
 /// @nodoc
 @JsonSerializable()
+
 class _CruiseBookingData implements CruiseBookingData {
   const _CruiseBookingData(
       {required this.cruiseBookingNumber, required this.cruiseShipName, required this.cruiseModelNumber, required this.cruiseLinerName, required this.cruiseDepartureTime, required this.cruiseArrivalTime, required this.cruiseDepartureLocation, required this.cruiseArrivalLocation});
@@ -352,17 +367,18 @@ class _CruiseBookingData implements CruiseBookingData {
 
   @JsonKey(includeFromJson: false, includeToJson: false)
   @override
-  int get hashCode =>
-      Object.hash(
-          runtimeType,
-          cruiseBookingNumber,
-          cruiseShipName,
-          cruiseModelNumber,
-          cruiseLinerName,
-          cruiseDepartureTime,
-          cruiseArrivalTime,
-          cruiseDepartureLocation,
-          cruiseArrivalLocation);
+  int get hashCode {
+    return Object.hash(
+        runtimeType,
+        cruiseBookingNumber,
+        cruiseShipName,
+        cruiseModelNumber,
+        cruiseLinerName,
+        cruiseDepartureTime,
+        cruiseArrivalTime,
+        cruiseDepartureLocation,
+        cruiseArrivalLocation);
+  }
 
   @override
   String toString() {
@@ -386,7 +402,6 @@ abstract mixin class _$CruiseBookingDataCopyWith<$Res>
 
 
 }
-
 /// @nodoc
 class __$CruiseBookingDataCopyWithImpl<$Res>
     implements _$CruiseBookingDataCopyWith<$Res> {

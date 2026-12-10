@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'campfire_data.dart';
@@ -9,6 +9,7 @@ part of 'campfire_data.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,54 @@ $CampfireDataCopyWith<CampfireData> get copyWith => _$CampfireDataCopyWithImpl<C
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is CampfireData&&(identical(other.campfireId, campfireId) || other.campfireId == campfireId)&&(identical(other.campfireBody, campfireBody) || other.campfireBody == campfireBody)&&(identical(other.campfirePostDate, campfirePostDate) || other.campfirePostDate == campfirePostDate)&&(identical(other.campfireUpdatedDate, campfireUpdatedDate) || other.campfireUpdatedDate == campfireUpdatedDate)&&const DeepCollectionEquality().equals(other.campfirePostImages, campfirePostImages)&&(identical(other.campfirePostType, campfirePostType) || other.campfirePostType == campfirePostType)&&(identical(other.campfirePostFavourites, campfirePostFavourites) || other.campfirePostFavourites == campfirePostFavourites)&&const DeepCollectionEquality().equals(other.campfirePostComments, campfirePostComments));
+  final _this = this as CampfireData;
+  return identical(this, other) ||
+      (other.runtimeType == runtimeType && other is CampfireData &&
+          (identical(other.campfireId, _this.campfireId) ||
+              other.campfireId == _this.campfireId) &&
+          (identical(other.campfireBody, _this.campfireBody) ||
+              other.campfireBody == _this.campfireBody) &&
+          (identical(other.campfirePostDate, _this.campfirePostDate) ||
+              other.campfirePostDate == _this.campfirePostDate) &&
+          (identical(other.campfireUpdatedDate, _this.campfireUpdatedDate) ||
+              other.campfireUpdatedDate == _this.campfireUpdatedDate) &&
+          const DeepCollectionEquality().equals(
+              other.campfirePostImages, _this.campfirePostImages) &&
+          (identical(other.campfirePostType, _this.campfirePostType) ||
+              other.campfirePostType == _this.campfirePostType) && (identical(
+          other.campfirePostFavourites, _this.campfirePostFavourites) ||
+          other.campfirePostFavourites == _this.campfirePostFavourites) &&
+          const DeepCollectionEquality().equals(
+              other.campfirePostComments, _this.campfirePostComments));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,campfireId,campfireBody,campfirePostDate,campfireUpdatedDate,const DeepCollectionEquality().hash(campfirePostImages),campfirePostType,campfirePostFavourites,const DeepCollectionEquality().hash(campfirePostComments));
+int get hashCode {
+  final _this = this as CampfireData;
+  return Object.hash(
+      runtimeType,
+      _this.campfireId,
+      _this.campfireBody,
+      _this.campfirePostDate,
+      _this.campfireUpdatedDate,
+      const DeepCollectionEquality().hash(_this.campfirePostImages),
+      _this.campfirePostType,
+      _this.campfirePostFavourites,
+      const DeepCollectionEquality().hash(_this.campfirePostComments));
+}
 
 @override
 String toString() {
-  return 'CampfireData(campfireId: $campfireId, campfireBody: $campfireBody, campfirePostDate: $campfirePostDate, campfireUpdatedDate: $campfireUpdatedDate, campfirePostImages: $campfirePostImages, campfirePostType: $campfirePostType, campfirePostFavourites: $campfirePostFavourites, campfirePostComments: $campfirePostComments)';
+  final _this = this as CampfireData;
+  return 'CampfireData(campfireId: ${_this.campfireId}, campfireBody: ${_this
+      .campfireBody}, campfirePostDate: ${_this
+      .campfirePostDate}, campfireUpdatedDate: ${_this
+      .campfireUpdatedDate}, campfirePostImages: ${_this
+      .campfirePostImages}, campfirePostType: ${_this
+      .campfirePostType}, campfirePostFavourites: ${_this
+      .campfirePostFavourites}, campfirePostComments: ${_this
+      .campfirePostComments})';
 }
 
 
@@ -66,7 +105,7 @@ class _$CampfireDataCopyWithImpl<$Res>
 /// Create a copy of CampfireData
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? campfireId = null,Object? campfireBody = null,Object? campfirePostDate = null,Object? campfireUpdatedDate = null,Object? campfirePostImages = freezed,Object? campfirePostType = null,Object? campfirePostFavourites = null,Object? campfirePostComments = null,}) {
-  return _then(_self.copyWith(
+  return _then(CampfireData(
 campfireId: null == campfireId ? _self.campfireId : campfireId // ignore: cast_nullable_to_non_nullable
 as String,campfireBody: null == campfireBody ? _self.campfireBody : campfireBody // ignore: cast_nullable_to_non_nullable
 as String,campfirePostDate: null == campfirePostDate ? _self.campfirePostDate : campfirePostDate // ignore: cast_nullable_to_non_nullable
@@ -216,7 +255,13 @@ return $default(_that.campfireId,_that.campfireBody,_that.campfirePostDate,_that
 @JsonSerializable()
 
 class _CampfireData implements CampfireData {
-  const _CampfireData({required this.campfireId, required this.campfireBody, required this.campfirePostDate, required this.campfireUpdatedDate, final  List<Uri>? campfirePostImages = const [], required this.campfirePostType, required this.campfirePostFavourites, required final  List<String> campfirePostComments}): _campfirePostImages = campfirePostImages,_campfirePostComments = campfirePostComments;
+  const _CampfireData(
+      {required this.campfireId, required this.campfireBody, required this.campfirePostDate, required this.campfireUpdatedDate, List<
+          Uri>? campfirePostImages = const [
+      ], required this.campfirePostType, required this.campfirePostFavourites, required List<
+          String> campfirePostComments})
+      : _campfirePostImages = campfirePostImages,
+        _campfirePostComments = campfirePostComments;
   factory _CampfireData.fromJson(Map<String, dynamic> json) => _$CampfireDataFromJson(json);
 
 @override final  String campfireId;
@@ -255,12 +300,40 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _CampfireData&&(identical(other.campfireId, campfireId) || other.campfireId == campfireId)&&(identical(other.campfireBody, campfireBody) || other.campfireBody == campfireBody)&&(identical(other.campfirePostDate, campfirePostDate) || other.campfirePostDate == campfirePostDate)&&(identical(other.campfireUpdatedDate, campfireUpdatedDate) || other.campfireUpdatedDate == campfireUpdatedDate)&&const DeepCollectionEquality().equals(other._campfirePostImages, _campfirePostImages)&&(identical(other.campfirePostType, campfirePostType) || other.campfirePostType == campfirePostType)&&(identical(other.campfirePostFavourites, campfirePostFavourites) || other.campfirePostFavourites == campfirePostFavourites)&&const DeepCollectionEquality().equals(other._campfirePostComments, _campfirePostComments));
+  return identical(this, other) ||
+      (other.runtimeType == runtimeType && other is _CampfireData &&
+          (identical(other.campfireId, campfireId) ||
+              other.campfireId == campfireId) &&
+          (identical(other.campfireBody, campfireBody) ||
+              other.campfireBody == campfireBody) &&
+          (identical(other.campfirePostDate, campfirePostDate) ||
+              other.campfirePostDate == campfirePostDate) &&
+          (identical(other.campfireUpdatedDate, campfireUpdatedDate) ||
+              other.campfireUpdatedDate == campfireUpdatedDate) &&
+          const DeepCollectionEquality().equals(
+              other.campfirePostImages, _campfirePostImages) &&
+          (identical(other.campfirePostType, campfirePostType) ||
+              other.campfirePostType == campfirePostType) &&
+          (identical(other.campfirePostFavourites, campfirePostFavourites) ||
+              other.campfirePostFavourites == campfirePostFavourites) &&
+          const DeepCollectionEquality().equals(
+              other.campfirePostComments, _campfirePostComments));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,campfireId,campfireBody,campfirePostDate,campfireUpdatedDate,const DeepCollectionEquality().hash(_campfirePostImages),campfirePostType,campfirePostFavourites,const DeepCollectionEquality().hash(_campfirePostComments));
+int get hashCode {
+  return Object.hash(
+      runtimeType,
+      campfireId,
+      campfireBody,
+      campfirePostDate,
+      campfireUpdatedDate,
+      const DeepCollectionEquality().hash(_campfirePostImages),
+      campfirePostType,
+      campfirePostFavourites,
+      const DeepCollectionEquality().hash(_campfirePostComments));
+}
 
 @override
 String toString() {

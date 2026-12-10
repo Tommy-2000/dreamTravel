@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'booking_data.dart';
@@ -9,6 +9,7 @@ part of 'booking_data.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -44,46 +45,57 @@ $BookingDataCopyWith<BookingData> get copyWith => _$BookingDataCopyWithImpl<Book
 
 @override
 bool operator ==(Object other) {
+  final _this = this as BookingData;
   return identical(this, other) ||
       (other.runtimeType == runtimeType && other is BookingData &&
-          (identical(other.bookingId, bookingId) ||
-              other.bookingId == bookingId) &&
-          (identical(other.bookingFirstName, bookingFirstName) ||
-              other.bookingFirstName == bookingFirstName) &&
-          (identical(other.bookingLastName, bookingLastName) ||
-              other.bookingLastName == bookingLastName) &&
-          (identical(other.bookingPassengers, bookingPassengers) ||
-              other.bookingPassengers == bookingPassengers) &&
-          (identical(other.bookingTotalCost, bookingTotalCost) ||
-              other.bookingTotalCost == bookingTotalCost) &&
-          (identical(other.travelData, travelData) ||
-              other.travelData == travelData) &&
+          (identical(other.bookingId, _this.bookingId) ||
+              other.bookingId == _this.bookingId) &&
+          (identical(other.bookingFirstName, _this.bookingFirstName) ||
+              other.bookingFirstName == _this.bookingFirstName) &&
+          (identical(other.bookingLastName, _this.bookingLastName) ||
+              other.bookingLastName == _this.bookingLastName) &&
+          (identical(other.bookingPassengers, _this.bookingPassengers) ||
+              other.bookingPassengers == _this.bookingPassengers) &&
+          (identical(other.bookingTotalCost, _this.bookingTotalCost) ||
+              other.bookingTotalCost == _this.bookingTotalCost) &&
+          (identical(other.travelData, _this.travelData) ||
+              other.travelData == _this.travelData) &&
           const DeepCollectionEquality().equals(
-              other.flightBoardingData, flightBoardingData) &&
+              other.flightBoardingData, _this.flightBoardingData) &&
           const DeepCollectionEquality().equals(
-              other.hotelBookingData, hotelBookingData) &&
+              other.hotelBookingData, _this.hotelBookingData) &&
           const DeepCollectionEquality().equals(
-              other.cruiseBookingData, cruiseBookingData));
+              other.cruiseBookingData, _this.cruiseBookingData));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode =>
-    Object.hash(
-        runtimeType,
-        bookingId,
-        bookingFirstName,
-        bookingLastName,
-        bookingPassengers,
-        bookingTotalCost,
-        travelData,
-        const DeepCollectionEquality().hash(flightBoardingData),
-        const DeepCollectionEquality().hash(hotelBookingData),
-        const DeepCollectionEquality().hash(cruiseBookingData));
+int get hashCode {
+  final _this = this as BookingData;
+  return Object.hash(
+      runtimeType,
+      _this.bookingId,
+      _this.bookingFirstName,
+      _this.bookingLastName,
+      _this.bookingPassengers,
+      _this.bookingTotalCost,
+      _this.travelData,
+      const DeepCollectionEquality().hash(_this.flightBoardingData),
+      const DeepCollectionEquality().hash(_this.hotelBookingData),
+      const DeepCollectionEquality().hash(_this.cruiseBookingData));
+}
 
 @override
 String toString() {
-  return 'BookingData(bookingId: $bookingId, bookingFirstName: $bookingFirstName, bookingLastName: $bookingLastName, bookingPassengers: $bookingPassengers, bookingTotalCost: $bookingTotalCost, travelData: $travelData, flightBoardingData: $flightBoardingData, hotelBookingData: $hotelBookingData, cruiseBookingData: $cruiseBookingData)';
+  final _this = this as BookingData;
+  return 'BookingData(bookingId: ${_this.bookingId}, bookingFirstName: ${_this
+      .bookingFirstName}, bookingLastName: ${_this
+      .bookingLastName}, bookingPassengers: ${_this
+      .bookingPassengers}, bookingTotalCost: ${_this
+      .bookingTotalCost}, travelData: ${_this
+      .travelData}, flightBoardingData: ${_this
+      .flightBoardingData}, hotelBookingData: ${_this
+      .hotelBookingData}, cruiseBookingData: ${_this.cruiseBookingData})';
 }
 
 
@@ -118,7 +130,7 @@ class _$BookingDataCopyWithImpl<$Res>
   @override
   $Res call(
       {Object? bookingId = null, Object? bookingFirstName = null, Object? bookingLastName = null, Object? bookingPassengers = null, Object? bookingTotalCost = null, Object? travelData = null, Object? flightBoardingData = freezed, Object? hotelBookingData = freezed, Object? cruiseBookingData = freezed,}) {
-  return _then(_self.copyWith(
+    return _then(BookingData(
 bookingId: null == bookingId ? _self.bookingId : bookingId // ignore: cast_nullable_to_non_nullable
 as String,bookingFirstName: null == bookingFirstName ? _self.bookingFirstName : bookingFirstName // ignore: cast_nullable_to_non_nullable
 as String,bookingLastName: null == bookingLastName ? _self.bookingLastName : bookingLastName // ignore: cast_nullable_to_non_nullable
@@ -127,11 +139,11 @@ as int,bookingTotalCost: null == bookingTotalCost ? _self.bookingTotalCost : boo
 as double,travelData: null == travelData ? _self.travelData : travelData // ignore: cast_nullable_to_non_nullable
 as TravelData,flightBoardingData: freezed == flightBoardingData ? _self.flightBoardingData : flightBoardingData // ignore: cast_nullable_to_non_nullable
 as List<FlightBoardingData>?,hotelBookingData: freezed == hotelBookingData ? _self.hotelBookingData : hotelBookingData // ignore: cast_nullable_to_non_nullable
-  as List<HotelBookingData>?,
-    cruiseBookingData: freezed == cruiseBookingData
-        ? _self.cruiseBookingData
-        : cruiseBookingData // ignore: cast_nullable_to_non_nullable
-    as List<CruiseBookingData>?,
+    as List<HotelBookingData>?,
+      cruiseBookingData: freezed == cruiseBookingData
+          ? _self.cruiseBookingData
+          : cruiseBookingData // ignore: cast_nullable_to_non_nullable
+      as List<CruiseBookingData>?,
   ));
 }
 /// Create a copy of BookingData
@@ -282,9 +294,9 @@ return $default(_that.bookingId,_that.bookingFirstName,_that.bookingLastName,_th
 
 class _BookingData implements BookingData {
   const _BookingData(
-      {required this.bookingId, required this.bookingFirstName, required this.bookingLastName, required this.bookingPassengers, required this.bookingTotalCost, required this.travelData, final List<
-          FlightBoardingData>? flightBoardingData = const [], final List<
-          HotelBookingData>? hotelBookingData = const [], final List<
+      {required this.bookingId, required this.bookingFirstName, required this.bookingLastName, required this.bookingPassengers, required this.bookingTotalCost, required this.travelData, List<
+          FlightBoardingData>? flightBoardingData = const [], List<
+          HotelBookingData>? hotelBookingData = const [], List<
           CruiseBookingData>? cruiseBookingData = const []})
       : _flightBoardingData = flightBoardingData,
         _hotelBookingData = hotelBookingData,
@@ -357,27 +369,28 @@ bool operator ==(Object other) {
           (identical(other.travelData, travelData) ||
               other.travelData == travelData) &&
           const DeepCollectionEquality().equals(
-              other._flightBoardingData, _flightBoardingData) &&
+              other.flightBoardingData, _flightBoardingData) &&
           const DeepCollectionEquality().equals(
-              other._hotelBookingData, _hotelBookingData) &&
+              other.hotelBookingData, _hotelBookingData) &&
           const DeepCollectionEquality().equals(
-              other._cruiseBookingData, _cruiseBookingData));
+              other.cruiseBookingData, _cruiseBookingData));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode =>
-    Object.hash(
-        runtimeType,
-        bookingId,
-        bookingFirstName,
-        bookingLastName,
-        bookingPassengers,
-        bookingTotalCost,
-        travelData,
-        const DeepCollectionEquality().hash(_flightBoardingData),
-        const DeepCollectionEquality().hash(_hotelBookingData),
-        const DeepCollectionEquality().hash(_cruiseBookingData));
+int get hashCode {
+  return Object.hash(
+      runtimeType,
+      bookingId,
+      bookingFirstName,
+      bookingLastName,
+      bookingPassengers,
+      bookingTotalCost,
+      travelData,
+      const DeepCollectionEquality().hash(_flightBoardingData),
+      const DeepCollectionEquality().hash(_hotelBookingData),
+      const DeepCollectionEquality().hash(_cruiseBookingData));
+}
 
 @override
 String toString() {

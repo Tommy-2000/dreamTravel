@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'user_data.dart';
@@ -9,6 +9,7 @@ part of 'user_data.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,64 @@ $UserDataCopyWith<UserData> get copyWith => _$UserDataCopyWithImpl<UserData>(thi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UserData&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.userFirstName, userFirstName) || other.userFirstName == userFirstName)&&(identical(other.userLastName, userLastName) || other.userLastName == userLastName)&&(identical(other.userGenderIdentity, userGenderIdentity) || other.userGenderIdentity == userGenderIdentity)&&(identical(other.userAge, userAge) || other.userAge == userAge)&&(identical(other.userCity, userCity) || other.userCity == userCity)&&(identical(other.userCountry, userCountry) || other.userCountry == userCountry)&&(identical(other.userNearestAirport, userNearestAirport) || other.userNearestAirport == userNearestAirport)&&const DeepCollectionEquality().equals(other.userFavouriteLocations, userFavouriteLocations)&&const DeepCollectionEquality().equals(other.userFavouriteSocialPosts, userFavouriteSocialPosts)&&const DeepCollectionEquality().equals(other.userSocialComments, userSocialComments));
+  final _this = this as UserData;
+  return identical(this, other) ||
+      (other.runtimeType == runtimeType && other is UserData &&
+          (identical(other.userId, _this.userId) ||
+              other.userId == _this.userId) &&
+          (identical(other.userFirstName, _this.userFirstName) ||
+              other.userFirstName == _this.userFirstName) &&
+          (identical(other.userLastName, _this.userLastName) ||
+              other.userLastName == _this.userLastName) &&
+          (identical(other.userGenderIdentity, _this.userGenderIdentity) ||
+              other.userGenderIdentity == _this.userGenderIdentity) &&
+          (identical(other.userAge, _this.userAge) ||
+              other.userAge == _this.userAge) &&
+          (identical(other.userCity, _this.userCity) ||
+              other.userCity == _this.userCity) &&
+          (identical(other.userCountry, _this.userCountry) ||
+              other.userCountry == _this.userCountry) &&
+          (identical(other.userNearestAirport, _this.userNearestAirport) ||
+              other.userNearestAirport == _this.userNearestAirport) &&
+          const DeepCollectionEquality().equals(
+              other.userFavouriteLocations, _this.userFavouriteLocations) &&
+          const DeepCollectionEquality().equals(
+              other.userFavouriteSocialPosts, _this.userFavouriteSocialPosts) &&
+          const DeepCollectionEquality().equals(
+              other.userSocialComments, _this.userSocialComments));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,userId,userFirstName,userLastName,userGenderIdentity,userAge,userCity,userCountry,userNearestAirport,const DeepCollectionEquality().hash(userFavouriteLocations),const DeepCollectionEquality().hash(userFavouriteSocialPosts),const DeepCollectionEquality().hash(userSocialComments));
+int get hashCode {
+  final _this = this as UserData;
+  return Object.hash(
+      runtimeType,
+      _this.userId,
+      _this.userFirstName,
+      _this.userLastName,
+      _this.userGenderIdentity,
+      _this.userAge,
+      _this.userCity,
+      _this.userCountry,
+      _this.userNearestAirport,
+      const DeepCollectionEquality().hash(_this.userFavouriteLocations),
+      const DeepCollectionEquality().hash(_this.userFavouriteSocialPosts),
+      const DeepCollectionEquality().hash(_this.userSocialComments));
+}
 
 @override
 String toString() {
-  return 'UserData(userId: $userId, userFirstName: $userFirstName, userLastName: $userLastName, userGenderIdentity: $userGenderIdentity, userAge: $userAge, userCity: $userCity, userCountry: $userCountry, userNearestAirport: $userNearestAirport, userFavouriteLocations: $userFavouriteLocations, userFavouriteSocialPosts: $userFavouriteSocialPosts, userSocialComments: $userSocialComments)';
+  final _this = this as UserData;
+  return 'UserData(userId: ${_this.userId}, userFirstName: ${_this
+      .userFirstName}, userLastName: ${_this
+      .userLastName}, userGenderIdentity: ${_this
+      .userGenderIdentity}, userAge: ${_this.userAge}, userCity: ${_this
+      .userCity}, userCountry: ${_this.userCountry}, userNearestAirport: ${_this
+      .userNearestAirport}, userFavouriteLocations: ${_this
+      .userFavouriteLocations}, userFavouriteSocialPosts: ${_this
+      .userFavouriteSocialPosts}, userSocialComments: ${_this
+      .userSocialComments})';
 }
 
 
@@ -66,7 +115,7 @@ class _$UserDataCopyWithImpl<$Res>
 /// Create a copy of UserData
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? userId = null,Object? userFirstName = null,Object? userLastName = null,Object? userGenderIdentity = null,Object? userAge = null,Object? userCity = null,Object? userCountry = null,Object? userNearestAirport = freezed,Object? userFavouriteLocations = freezed,Object? userFavouriteSocialPosts = freezed,Object? userSocialComments = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(UserData(
 userId: null == userId ? _self.userId : userId // ignore: cast_nullable_to_non_nullable
 as String,userFirstName: null == userFirstName ? _self.userFirstName : userFirstName // ignore: cast_nullable_to_non_nullable
 as String,userLastName: null == userLastName ? _self.userLastName : userLastName // ignore: cast_nullable_to_non_nullable
@@ -219,7 +268,14 @@ return $default(_that.userId,_that.userFirstName,_that.userLastName,_that.userGe
 @JsonSerializable()
 
 class _UserData implements UserData {
-  const _UserData({required this.userId, required this.userFirstName, required this.userLastName, required this.userGenderIdentity, required this.userAge, required this.userCity, required this.userCountry, this.userNearestAirport = 'Unknown Airport', final  List<TravelData>? userFavouriteLocations = const [], final  List<CampfireData>? userFavouriteSocialPosts = const [], final  List<String>? userSocialComments = const []}): _userFavouriteLocations = userFavouriteLocations,_userFavouriteSocialPosts = userFavouriteSocialPosts,_userSocialComments = userSocialComments;
+  const _UserData(
+      {required this.userId, required this.userFirstName, required this.userLastName, required this.userGenderIdentity, required this.userAge, required this.userCity, required this.userCountry, this.userNearestAirport = 'Unknown Airport', List<
+          TravelData>? userFavouriteLocations = const [], List<
+          CampfireData>? userFavouriteSocialPosts = const [], List<
+          String>? userSocialComments = const []})
+      : _userFavouriteLocations = userFavouriteLocations,
+        _userFavouriteSocialPosts = userFavouriteSocialPosts,
+        _userSocialComments = userSocialComments;
   factory _UserData.fromJson(Map<String, dynamic> json) => _$UserDataFromJson(json);
 
 @override final  String userId;
@@ -271,12 +327,46 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _UserData&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.userFirstName, userFirstName) || other.userFirstName == userFirstName)&&(identical(other.userLastName, userLastName) || other.userLastName == userLastName)&&(identical(other.userGenderIdentity, userGenderIdentity) || other.userGenderIdentity == userGenderIdentity)&&(identical(other.userAge, userAge) || other.userAge == userAge)&&(identical(other.userCity, userCity) || other.userCity == userCity)&&(identical(other.userCountry, userCountry) || other.userCountry == userCountry)&&(identical(other.userNearestAirport, userNearestAirport) || other.userNearestAirport == userNearestAirport)&&const DeepCollectionEquality().equals(other._userFavouriteLocations, _userFavouriteLocations)&&const DeepCollectionEquality().equals(other._userFavouriteSocialPosts, _userFavouriteSocialPosts)&&const DeepCollectionEquality().equals(other._userSocialComments, _userSocialComments));
+  return identical(this, other) ||
+      (other.runtimeType == runtimeType && other is _UserData &&
+          (identical(other.userId, userId) || other.userId == userId) &&
+          (identical(other.userFirstName, userFirstName) ||
+              other.userFirstName == userFirstName) &&
+          (identical(other.userLastName, userLastName) ||
+              other.userLastName == userLastName) &&
+          (identical(other.userGenderIdentity, userGenderIdentity) ||
+              other.userGenderIdentity == userGenderIdentity) &&
+          (identical(other.userAge, userAge) || other.userAge == userAge) &&
+          (identical(other.userCity, userCity) || other.userCity == userCity) &&
+          (identical(other.userCountry, userCountry) ||
+              other.userCountry == userCountry) &&
+          (identical(other.userNearestAirport, userNearestAirport) ||
+              other.userNearestAirport == userNearestAirport) &&
+          const DeepCollectionEquality().equals(
+              other.userFavouriteLocations, _userFavouriteLocations) &&
+          const DeepCollectionEquality().equals(
+              other.userFavouriteSocialPosts, _userFavouriteSocialPosts) &&
+          const DeepCollectionEquality().equals(
+              other.userSocialComments, _userSocialComments));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,userId,userFirstName,userLastName,userGenderIdentity,userAge,userCity,userCountry,userNearestAirport,const DeepCollectionEquality().hash(_userFavouriteLocations),const DeepCollectionEquality().hash(_userFavouriteSocialPosts),const DeepCollectionEquality().hash(_userSocialComments));
+int get hashCode {
+  return Object.hash(
+      runtimeType,
+      userId,
+      userFirstName,
+      userLastName,
+      userGenderIdentity,
+      userAge,
+      userCity,
+      userCountry,
+      userNearestAirport,
+      const DeepCollectionEquality().hash(_userFavouriteLocations),
+      const DeepCollectionEquality().hash(_userFavouriteSocialPosts),
+      const DeepCollectionEquality().hash(_userSocialComments));
+}
 
 @override
 String toString() {
