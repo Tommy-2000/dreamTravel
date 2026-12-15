@@ -5,13 +5,11 @@ import 'package:dreamtravel/state/explore_state.dart';
 import 'package:dreamtravel/state/global_state.dart';
 import 'package:dreamtravel/ui/common/responsive_render.dart';
 import 'package:dreamtravel/ui/common/slivers/sliver_root_appbar.dart';
-import 'package:flutter/material.dart';
-import 'package:flutter/rendering.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_staggered_grid_view/flutter_staggered_grid_view.dart';
 import 'package:gap/gap.dart';
-import 'package:go_router/go_router.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../constants/app_values.dart';
 import '../common/cards/trip_card.dart';
@@ -39,13 +37,18 @@ class _ExploreScreenState extends ConsumerState<ExploreScreen> {
           color: Colors.lightBlueAccent,
           shape: StadiumBorder(side: BorderSide.none),
           shadowColor: Colors.black,
-          child: Center(
-            child: Text(
-              sliverHeaderText,
-              style: GoogleFonts.montserrat(
-                fontSize: 20,
-                fontWeight: FontWeight.bold,
-                color: Colors.white,
+          child: Container(
+            decoration: BoxDecoration(
+                color: Colors.blueGrey
+            ),
+            child: Center(
+              child: Text(
+                sliverHeaderText,
+                style: GoogleFonts.montserrat(
+                  fontSize: 20,
+                  fontWeight: FontWeight.bold,
+                  color: Colors.white,
+                ),
               ),
             ),
           ),
@@ -109,7 +112,7 @@ class _ExploreScreenState extends ConsumerState<ExploreScreen> {
           travelDataList[renderIndex].travelImageUrl ?? imageUrlNullAddress,
       travelTotalCost: travelDataList[renderIndex].travelTotalCost,
       tripCardOnTap: () {
-        NavBranch().goToBranch(context, 'routePath', 'queryParameters');
+        NavBranch().goToBranch(context, '/trip_details/:travelId', '00001');
       },
     );
   }

@@ -56,8 +56,10 @@ dependencies:
   flutter_secure_storage: ^11.2.0
   local_auth: ^3.0.2
   flutter_cache_manager: ^3.5.0
+  # From Flutter 3.50 and later, Material and Cupertino UI packages are standalone packages by default
+  material_ui: any
 
-
+  cached_network_image_platform_interface: any
 dev_dependencies:
   flutter_test:
     sdk: flutter

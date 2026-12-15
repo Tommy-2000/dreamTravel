@@ -6,8 +6,8 @@ import 'package:dreamtravel/ui/common/cards/booking_cards/booking_summary_card.d
 import 'package:dreamtravel/ui/common/cards/booking_cards/cruise_booking_card.dart';
 import 'package:dreamtravel/ui/common/cards/booking_cards/folding_card.dart';
 import 'package:dreamtravel/ui/common/cards/booking_cards/hotel_booking_card.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../../data/sample_data/sample_booking_data.dart';
 import 'flight_boarding_card.dart';

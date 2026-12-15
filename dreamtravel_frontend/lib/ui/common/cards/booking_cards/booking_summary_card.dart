@@ -4,9 +4,9 @@ import 'package:dreamtravel/state/providers/state_providers.dart';
 import 'package:dreamtravel/ui/common/cards/rounded_card.dart';
 import 'package:dreamtravel/ui/common/cards/text_card.dart';
 import 'package:dreamtravel/ui/common/image_not_found.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'booking_image_card.dart';
 

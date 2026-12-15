@@ -5,7 +5,7 @@ import 'package:dreamtravel/data/cruise_booking_data.dart';
 import 'package:dreamtravel/data/flight_boarding_data.dart';
 import 'package:dreamtravel/data/hotel_booking_data.dart';
 import 'package:dreamtravel/data/travel_data.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 final sampleBookingDataList = [
   BookingData(

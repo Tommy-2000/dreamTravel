@@ -3,12 +3,10 @@ import 'package:dreamtravel/state/campfire_event.dart';
 import 'package:dreamtravel/state/campfire_state.dart';
 import 'package:dreamtravel/ui/common/cards/campfire_adventure_card.dart';
 import 'package:dreamtravel/ui/common/cards/campfire_trip_card.dart';
-import 'package:flutter/material.dart';
-import 'package:flutter/rendering.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_staggered_grid_view/flutter_staggered_grid_view.dart';
 import 'package:gap/gap.dart';
-import 'package:google_fonts/google_fonts.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../common/responsive_render.dart';
 import '../common/slivers/sliver_root_appbar.dart';

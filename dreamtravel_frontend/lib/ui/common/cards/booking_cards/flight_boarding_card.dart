@@ -1,10 +1,9 @@
+import 'package:dreamtravel/constants/app_values.dart';
 import 'package:dreamtravel/data/flight_boarding_data.dart';
 import 'package:dreamtravel/ui/common/cards/text_card.dart';
-import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
-
-import 'package:dreamtravel/constants/app_values.dart';
 import 'package:intl/intl.dart';
+import 'package:material_ui/material_ui.dart';
 
 class FlightBoardingCard extends StatelessWidget {
   final FlightBoardingData? flightBoardingData;

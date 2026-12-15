@@ -1,7 +1,7 @@
 import 'package:barcode/barcode.dart';
 import 'package:dreamtravel/data/cruise_booking_data.dart';
 import 'package:dreamtravel/logic/utils/barcode_generator.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class CruiseBarcodeCard extends StatelessWidget {
   final CruiseBookingData cruiseBookingData;

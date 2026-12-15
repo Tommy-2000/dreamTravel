@@ -1,8 +1,9 @@
 import 'dart:async';
+
 import 'package:fluentui_system_icons/fluentui_system_icons.dart';
-import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../data/sample_data/sample_travel_data.dart';
 import '../buttons/filter_travel_button.dart';

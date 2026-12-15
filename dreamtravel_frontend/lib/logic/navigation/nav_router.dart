@@ -3,9 +3,9 @@ import 'package:dreamtravel/ui/screens/booking_details_screen.dart';
 import 'package:dreamtravel/ui/screens/campfire_details_screen.dart';
 import 'package:dreamtravel/ui/screens/search_screen.dart';
 import 'package:dreamtravel/ui/screens/trip_details_screen.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../ui/common/navigation/nav_screen_model.dart';
 import '../../ui/root/nav_scaffold.dart';

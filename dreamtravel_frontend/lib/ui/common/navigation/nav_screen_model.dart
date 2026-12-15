@@ -2,11 +2,11 @@ import 'package:cached_network_image/cached_network_image.dart';
 import 'package:dreamtravel/ui/screens/diary_screen.dart';
 import 'package:dreamtravel/ui/screens/search_screen.dart';
 import 'package:fluentui_system_icons/fluentui_system_icons.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../screens/bookings_screen.dart';
-import '../../screens/explore_screen.dart';
 import '../../screens/campfire_screen.dart';
+import '../../screens/explore_screen.dart';
 import '../../screens/user_screen.dart';
 
 class NavScreenModel {

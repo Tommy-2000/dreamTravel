@@ -1,3 +1,5 @@
+import 'dart:developer';
+
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:cached_network_image_platform_interface/cached_network_image_platform_interface.dart';
 import 'package:dreamtravel/ui/common/buttons/trip_favourite_button.dart';
@@ -5,11 +7,10 @@ import 'package:dreamtravel/ui/common/cards/rounded_card.dart';
 import 'package:dreamtravel/ui/common/cards/text_card.dart';
 import 'package:dreamtravel/ui/common/image_not_found.dart';
 import 'package:dreamtravel/ui/common/responsive_render.dart';
-import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../buttons/trip_details_button.dart';
-import '../delegates/parallax_flow_delegate.dart';
 
 class TripCard extends StatefulWidget {
   final ResponsiveRender responsiveRender;
@@ -46,8 +47,8 @@ class _TripCardState extends State<TripCard> {
         key: cardBackgroundKey,
         height: 1500,
         width: 1000,
-        memCacheHeight: 1500,
-        memCacheWidth: 1000,
+        memCacheHeight: 750,
+        memCacheWidth: 500,
         fit: BoxFit.cover,
         imageUrl: widget.travelImageUrl,
         // Load a progress placeholder while fetching image url
@@ -57,24 +58,6 @@ class _TripCardState extends State<TripCard> {
             Center(child: SizedBox(child: ImageNotFound())),
         imageRenderMethodForWeb: ImageRenderMethodForWeb
             .HtmlImage, // When rendering on web, it should use the default web caching method
-      ),
-    );
-  }
-
-  Widget cardGradient(ColorScheme colourScheme) {
-    bool cardOnHover = false;
-    return RoundedCard(
-      child: Positioned.fill(
-        child: DecoratedBox(
-          decoration: BoxDecoration(
-            gradient: LinearGradient(
-              colors: [Colors.transparent, Colors.black.withValues(alpha: 0.7)],
-              begin: Alignment.topCenter,
-              end: Alignment.bottomCenter,
-              stops: const [0.6, 0.95],
-            ),
-          ),
-        ),
       ),
     );
   }
@@ -167,14 +150,13 @@ class _TripCardState extends State<TripCard> {
         child: Stack(
           children: [
             cardImage(context, GlobalKey()),
-            cardGradient(colourScheme),
             cardText(responsiveRender, colourScheme),
             Positioned(
               right: 20,
               bottom: 60,
               child: TripDetailsButton(
                 colourScheme: colourScheme,
-                buttonCallback: () => widget.tripCardOnTap,
+                buttonCallback: () => {log("Open Trip Details")},
               ),
             ),
             Positioned(

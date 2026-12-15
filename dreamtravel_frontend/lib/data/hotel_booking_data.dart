@@ -1,9 +1,6 @@
-import 'package:flutter/material.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
-
 part 'hotel_booking_data.freezed.dart';
-
 part 'hotel_booking_data.g.dart';
 
 @freezed

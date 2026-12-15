@@ -2,8 +2,8 @@ import 'package:cached_network_image/cached_network_image.dart';
 import 'package:dreamtravel/ui/common/buttons/campfire_reaction_button.dart';
 import 'package:dreamtravel/ui/common/buttons/campfire_share_button.dart';
 import 'package:dreamtravel/ui/common/image_not_found.dart';
-import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:material_ui/material_ui.dart';
 
 class CampfireAdventureCard extends StatefulWidget {
   final String? cardBody;

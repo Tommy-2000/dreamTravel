@@ -4,12 +4,11 @@ import 'package:dreamtravel/state/bookings_state.dart';
 import 'package:dreamtravel/ui/common/cards/booking_cards/folding_booking_card.dart';
 import 'package:dreamtravel/ui/common/cards/create_booking_card.dart';
 import 'package:dreamtravel/ui/common/slivers/sliver_header_delegate.dart';
-import 'package:flutter/material.dart';
-import 'package:flutter/rendering.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_staggered_grid_view/flutter_staggered_grid_view.dart';
 import 'package:gap/gap.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../common/responsive_render.dart';
 import '../common/slivers/sliver_root_appbar.dart';
@@ -71,8 +70,7 @@ class _BookingsScreenState extends ConsumerState<BookingsScreen> {
               : paintPortraitQuiltedGridDelegate(),
           // Otherwise, render a portrait grid
           delegate: renderSliverChildrenBuilder(
-            value,
-          ), // Render the children components as Sliver widgets within the SliverGrid
+              value), // Render the children components as Sliver widgets within the SliverGrid
         );
       case AsyncLoading():
         return SliverToBoxAdapter(
@@ -178,7 +176,11 @@ class _BookingsScreenState extends ConsumerState<BookingsScreen> {
           sliverRootFilterButtonToggled: false,
         ),
         SliverToBoxAdapter(child: Gap(10)),
-        SliverToBoxAdapter(child: CreateBookingCard()),
+        SliverToBoxAdapter(
+          child: CreateBookingCard(
+
+          ),
+        ),
         // Pass the async list from the screen's state future provider prior to rendering the grid
         renderBookingsGrid(asyncBookingDataList),
       ],

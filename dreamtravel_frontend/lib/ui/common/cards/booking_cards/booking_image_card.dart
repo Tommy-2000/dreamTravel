@@ -1,7 +1,7 @@
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:cached_network_image_platform_interface/cached_network_image_platform_interface.dart';
 import 'package:dreamtravel/ui/common/image_not_found.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class BookingImageCard extends StatelessWidget {
   const BookingImageCard({
@@ -18,7 +18,8 @@ class BookingImageCard extends StatelessWidget {
     return Card(
       key: GlobalKey(),
       child: CachedNetworkImage(
-        width: 275,
+        width: 300,
+        memCacheWidth: 150,
         fit: BoxFit.cover,
         imageUrl: bookingImageUrl,
         // Load a progress placeholder while fetching image url

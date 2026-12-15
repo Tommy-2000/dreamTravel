@@ -1,7 +1,7 @@
 import 'package:dreamtravel/ui/common/navigation/bottom_nav_bar_scaffold.dart';
 import 'package:dreamtravel/ui/common/navigation/nav_rail_scaffold.dart';
-import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
 
 class NavScaffold extends StatefulWidget {
   const NavScaffold({Key? key, required this.navigationShell})

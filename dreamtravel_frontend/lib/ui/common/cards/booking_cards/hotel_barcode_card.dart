@@ -2,7 +2,7 @@ import 'package:barcode/barcode.dart';
 import 'package:dreamtravel/constants/app_values.dart';
 import 'package:dreamtravel/data/hotel_booking_data.dart';
 import 'package:dreamtravel/logic/utils/barcode_generator.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class HotelBarcodeCard extends StatelessWidget {
   final HotelBookingData? hotelBookingData;
