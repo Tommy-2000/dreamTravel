@@ -16,7 +16,21 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$CampfireData {
 
- String get campfireId; String get campfireBody; DateTime get campfirePostDate; DateTime get campfireUpdatedDate; List<Uri>? get campfirePostImages; CampfirePostType get campfirePostType; int get campfirePostFavourites; List<String> get campfirePostComments;
+  String get campfireId;
+
+  String get campfireBody;
+
+  DateTime get campfirePostDate;
+
+  DateTime get campfireUpdatedDate;
+
+  List<String>? get campfirePostImages;
+
+  CampfirePostType get campfirePostType;
+
+  int get campfirePostFavourites;
+
+  List<String> get campfirePostComments;
 /// Create a copy of CampfireData
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -87,7 +101,9 @@ abstract mixin class $CampfireDataCopyWith<$Res>  {
   factory $CampfireDataCopyWith(CampfireData value, $Res Function(CampfireData) _then) = _$CampfireDataCopyWithImpl;
 @useResult
 $Res call({
- String campfireId, String campfireBody, DateTime campfirePostDate, DateTime campfireUpdatedDate, List<Uri>? campfirePostImages, CampfirePostType campfirePostType, int campfirePostFavourites, List<String> campfirePostComments
+  String campfireId, String campfireBody, DateTime campfirePostDate, DateTime campfireUpdatedDate, List<
+      String>? campfirePostImages, CampfirePostType campfirePostType, int campfirePostFavourites, List<
+      String> campfirePostComments
 });
 
 
@@ -111,7 +127,10 @@ as String,campfireBody: null == campfireBody ? _self.campfireBody : campfireBody
 as String,campfirePostDate: null == campfirePostDate ? _self.campfirePostDate : campfirePostDate // ignore: cast_nullable_to_non_nullable
 as DateTime,campfireUpdatedDate: null == campfireUpdatedDate ? _self.campfireUpdatedDate : campfireUpdatedDate // ignore: cast_nullable_to_non_nullable
 as DateTime,campfirePostImages: freezed == campfirePostImages ? _self.campfirePostImages : campfirePostImages // ignore: cast_nullable_to_non_nullable
-as List<Uri>?,campfirePostType: null == campfirePostType ? _self.campfirePostType : campfirePostType // ignore: cast_nullable_to_non_nullable
+  as List<String>?,
+    campfirePostType: null == campfirePostType
+        ? _self.campfirePostType
+        : campfirePostType // ignore: cast_nullable_to_non_nullable
 as CampfirePostType,campfirePostFavourites: null == campfirePostFavourites ? _self.campfirePostFavourites : campfirePostFavourites // ignore: cast_nullable_to_non_nullable
 as int,campfirePostComments: null == campfirePostComments ? _self.campfirePostComments : campfirePostComments // ignore: cast_nullable_to_non_nullable
 as List<String>,
@@ -199,7 +218,7 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String campfireId,  String campfireBody,  DateTime campfirePostDate,  DateTime campfireUpdatedDate,  List<Uri>? campfirePostImages,  CampfirePostType campfirePostType,  int campfirePostFavourites,  List<String> campfirePostComments)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String campfireId, String campfireBody, DateTime campfirePostDate, DateTime campfireUpdatedDate, List<String>? campfirePostImages, CampfirePostType campfirePostType, int campfirePostFavourites, List<String> campfirePostComments)? $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _CampfireData() when $default != null:
 return $default(_that.campfireId,_that.campfireBody,_that.campfirePostDate,_that.campfireUpdatedDate,_that.campfirePostImages,_that.campfirePostType,_that.campfirePostFavourites,_that.campfirePostComments);case _:
@@ -220,7 +239,7 @@ return $default(_that.campfireId,_that.campfireBody,_that.campfirePostDate,_that
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String campfireId,  String campfireBody,  DateTime campfirePostDate,  DateTime campfireUpdatedDate,  List<Uri>? campfirePostImages,  CampfirePostType campfirePostType,  int campfirePostFavourites,  List<String> campfirePostComments)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String campfireId, String campfireBody, DateTime campfirePostDate, DateTime campfireUpdatedDate, List<String>? campfirePostImages, CampfirePostType campfirePostType, int campfirePostFavourites, List<String> campfirePostComments) $default,) {final _that = this;
 switch (_that) {
 case _CampfireData():
 return $default(_that.campfireId,_that.campfireBody,_that.campfirePostDate,_that.campfireUpdatedDate,_that.campfirePostImages,_that.campfirePostType,_that.campfirePostFavourites,_that.campfirePostComments);case _:
@@ -240,7 +259,7 @@ return $default(_that.campfireId,_that.campfireBody,_that.campfirePostDate,_that
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String campfireId,  String campfireBody,  DateTime campfirePostDate,  DateTime campfireUpdatedDate,  List<Uri>? campfirePostImages,  CampfirePostType campfirePostType,  int campfirePostFavourites,  List<String> campfirePostComments)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String campfireId, String campfireBody, DateTime campfirePostDate, DateTime campfireUpdatedDate, List<String>? campfirePostImages, CampfirePostType campfirePostType, int campfirePostFavourites, List<String> campfirePostComments)? $default,) {final _that = this;
 switch (_that) {
 case _CampfireData() when $default != null:
 return $default(_that.campfireId,_that.campfireBody,_that.campfirePostDate,_that.campfireUpdatedDate,_that.campfirePostImages,_that.campfirePostType,_that.campfirePostFavourites,_that.campfirePostComments);case _:
@@ -257,7 +276,7 @@ return $default(_that.campfireId,_that.campfireBody,_that.campfirePostDate,_that
 class _CampfireData implements CampfireData {
   const _CampfireData(
       {required this.campfireId, required this.campfireBody, required this.campfirePostDate, required this.campfireUpdatedDate, List<
-          Uri>? campfirePostImages = const [
+          String>? campfirePostImages = const [
       ], required this.campfirePostType, required this.campfirePostFavourites, required List<
           String> campfirePostComments})
       : _campfirePostImages = campfirePostImages,
@@ -268,8 +287,11 @@ class _CampfireData implements CampfireData {
 @override final  String campfireBody;
 @override final  DateTime campfirePostDate;
 @override final  DateTime campfireUpdatedDate;
- final  List<Uri>? _campfirePostImages;
-@override@JsonKey() List<Uri>? get campfirePostImages {
+  final List<String>? _campfirePostImages;
+
+  @override
+  @JsonKey()
+  List<String>? get campfirePostImages {
   final value = _campfirePostImages;
   if (value == null) return null;
   if (_campfirePostImages is EqualUnmodifiableListView) return _campfirePostImages;
@@ -348,7 +370,9 @@ abstract mixin class _$CampfireDataCopyWith<$Res> implements $CampfireDataCopyWi
   factory _$CampfireDataCopyWith(_CampfireData value, $Res Function(_CampfireData) _then) = __$CampfireDataCopyWithImpl;
 @override @useResult
 $Res call({
- String campfireId, String campfireBody, DateTime campfirePostDate, DateTime campfireUpdatedDate, List<Uri>? campfirePostImages, CampfirePostType campfirePostType, int campfirePostFavourites, List<String> campfirePostComments
+  String campfireId, String campfireBody, DateTime campfirePostDate, DateTime campfireUpdatedDate, List<
+      String>? campfirePostImages, CampfirePostType campfirePostType, int campfirePostFavourites, List<
+      String> campfirePostComments
 });
 
 
@@ -372,7 +396,10 @@ as String,campfireBody: null == campfireBody ? _self.campfireBody : campfireBody
 as String,campfirePostDate: null == campfirePostDate ? _self.campfirePostDate : campfirePostDate // ignore: cast_nullable_to_non_nullable
 as DateTime,campfireUpdatedDate: null == campfireUpdatedDate ? _self.campfireUpdatedDate : campfireUpdatedDate // ignore: cast_nullable_to_non_nullable
 as DateTime,campfirePostImages: freezed == campfirePostImages ? _self._campfirePostImages : campfirePostImages // ignore: cast_nullable_to_non_nullable
-as List<Uri>?,campfirePostType: null == campfirePostType ? _self.campfirePostType : campfirePostType // ignore: cast_nullable_to_non_nullable
+  as List<String>?,
+    campfirePostType: null == campfirePostType
+        ? _self.campfirePostType
+        : campfirePostType // ignore: cast_nullable_to_non_nullable
 as CampfirePostType,campfirePostFavourites: null == campfirePostFavourites ? _self.campfirePostFavourites : campfirePostFavourites // ignore: cast_nullable_to_non_nullable
 as int,campfirePostComments: null == campfirePostComments ? _self._campfirePostComments : campfirePostComments // ignore: cast_nullable_to_non_nullable
 as List<String>,

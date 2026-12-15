@@ -16,7 +16,7 @@ _CampfireData _$CampfireDataFromJson(Map<String, dynamic> json) =>
       ),
       campfirePostImages:
           (json['campfirePostImages'] as List<dynamic>?)
-              ?.map((e) => Uri.parse(e as String))
+              ?.map((e) => e as String)
               .toList() ??
           const [],
       campfirePostType: $enumDecode(
@@ -35,9 +35,7 @@ Map<String, dynamic> _$CampfireDataToJson(_CampfireData instance) =>
       'campfireBody': instance.campfireBody,
       'campfirePostDate': instance.campfirePostDate.toIso8601String(),
       'campfireUpdatedDate': instance.campfireUpdatedDate.toIso8601String(),
-      'campfirePostImages': instance.campfirePostImages
-          ?.map((e) => e.toString())
-          .toList(),
+      'campfirePostImages': instance.campfirePostImages,
       'campfirePostType': _$CampfirePostTypeEnumMap[instance.campfirePostType]!,
       'campfirePostFavourites': instance.campfirePostFavourites,
       'campfirePostComments': instance.campfirePostComments,
