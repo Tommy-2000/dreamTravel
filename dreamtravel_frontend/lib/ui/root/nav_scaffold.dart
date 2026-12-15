@@ -37,11 +37,14 @@ class _NavScaffoldState extends State<NavScaffold> {
         extendBodyBehindAppBar: true,
         drawerBarrierDismissible: true,
         resizeToAvoidBottomInset: true,
-        body: Row(
-          children: [
-            Flexible(child: widget.navigationShell),
-            if (landscapeWindow) NavRailScaffold(widget.navigationShell),
-          ],
+        body: MaterialUiCompatibilityBridge(
+          // This is a temporary migration utility for third-party packages that have not yet migrated to material_ui
+          child: Row(
+            children: [
+              Flexible(child: widget.navigationShell),
+              if (landscapeWindow) NavRailScaffold(widget.navigationShell),
+            ],
+          ),
         ),
         bottomNavigationBar: landscapeWindow
             ? null
