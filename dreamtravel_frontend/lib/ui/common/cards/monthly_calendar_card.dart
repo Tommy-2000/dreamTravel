@@ -1,8 +1,8 @@
 import 'package:dreamtravel/state/global_event.dart';
 import 'package:dreamtravel/state/global_state.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:material_ui/material_ui.dart';
 
 class MonthlyCalendarCard extends StatelessWidget
     with GlobalState, GlobalEvent {

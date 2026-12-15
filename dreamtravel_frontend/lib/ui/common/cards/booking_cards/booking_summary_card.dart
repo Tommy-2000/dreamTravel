@@ -1,11 +1,12 @@
 import 'package:dreamtravel/constants/app_values.dart';
 import 'package:dreamtravel/data/booking_data.dart';
 import 'package:dreamtravel/state/providers/state_providers.dart';
+import 'package:dreamtravel/ui/common/cards/rounded_card.dart';
 import 'package:dreamtravel/ui/common/cards/text_card.dart';
 import 'package:dreamtravel/ui/common/image_not_found.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'booking_image_card.dart';
 
@@ -25,121 +26,137 @@ class BookingSummaryCard extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final colourScheme = Theme.of(context).colorScheme;
 
-    final bookingData = ref.watch(bookingDataProvider);
+    final bookingDataList = ref.watch(bookingDataListProvider);
 
-    return Padding(
-      padding: const EdgeInsets.all(10),
-      child: ClipRRect(
-        borderRadius: BorderRadius.circular(50),
-        child: bookingData.when(
-          data: (data) => Row(
-            children: [
-              BookingImageCard(
-                bookingImageUrl: bookingImageUrl ?? imageUrlNullAddress,
-                context: context,
-              ),
-              bookingDetails(colourScheme, data)
-            ],
-          ),
-          error: (err, stack) => ImageNotFound(),
-          loading: () => const CircularProgressIndicator(),
-        ),
-      ),
-    );
-  }
-
-  Widget bookingDetails(ColorScheme colourScheme, List<BookingData> data) {
-    return Card(
-      key: GlobalKey(),
-      child: ClipRRect(
-        borderRadius: BorderRadius.circular(20),
-        child: Column(
-          spacing: 0,
+    return ClipRRect(
+      borderRadius: BorderRadius.circular(75),
+      child: bookingDataList.when(
+        data: (data) =>
+            Stack(
           children: [
-            TextCard(
-              data: "#${data[0].bookingId}",
-              fontSize: appIsLandscape ? 20 : 15,
-              fontWeight: FontWeight.bold,
-              fontStyle: GoogleFonts.montserrat().fontStyle,
-              fontColour: colourScheme.primary,
-              minFontSize: 10,
-              maxLines: 1,
-              softWrap: true,
-              textAlign: TextAlign.start,
-              textOverflow: TextOverflow.fade,
+            BookingImageCard(
+              bookingImageUrl: bookingImageUrl ?? imageUrlNullAddress,
+              context: context,
             ),
-            TextCard(
-              data: data[0].bookingFirstName,
-              fontSize: appIsLandscape ? 20 : 15,
-              fontWeight: FontWeight.bold,
-              fontStyle: GoogleFonts.montserrat().fontStyle,
-              fontColour: colourScheme.primary,
-              minFontSize: 10,
-              maxLines: 1,
-              softWrap: true,
-              textAlign: TextAlign.start,
-              textOverflow: TextOverflow.fade,
-            ),
-            TextCard(
-              data: data[0].bookingLastName,
-              fontSize: appIsLandscape ? 20 : 15,
-              fontWeight: FontWeight.bold,
-              fontStyle: GoogleFonts.montserrat().fontStyle,
-              fontColour: colourScheme.primary,
-              minFontSize: 10,
-              maxLines: 1,
-              softWrap: true,
-              textAlign: TextAlign.start,
-              textOverflow: TextOverflow.fade,
-            ),
-            TextCard(
-              data: "${data[0].bookingPassengers}",
-              fontSize: appIsLandscape ? 20 : 15,
-              fontWeight: FontWeight.bold,
-              fontStyle: GoogleFonts.montserrat().fontStyle,
-              fontColour: colourScheme.primary,
-              minFontSize: 10,
-              maxLines: 1,
-              softWrap: true,
-              textAlign: TextAlign.start,
-              textOverflow: TextOverflow.fade,
-            ),
-            TextCard(
-              data: "£${data[0].bookingPrice}",
-              fontSize: appIsLandscape ? 20 : 15,
-              fontWeight: FontWeight.bold,
-              fontStyle: GoogleFonts.montserrat().fontStyle,
-              fontColour: colourScheme.primary,
-              minFontSize: 10,
-              maxLines: 1,
-              softWrap: true,
-              textAlign: TextAlign.start,
-              textOverflow: TextOverflow.fade,
-            ),
-            Row(
-              children: [
-                data[0].flightBoardingData == null &&
-                    data[0].flightBoardingData!.isEmpty
-                    ? Icon(Icons.flight_rounded)
-                    : const Placeholder(),
-                data[0].hotelBookingData == null &&
-                    data[0].hotelBookingData!.isEmpty
-                    ? Icon(Icons.hotel_rounded)
-                    : const Placeholder(),
-                data[0].tourBookingData == null &&
-                    data[0].tourBookingData!.isEmpty
-                    ? Icon(Icons.tour_rounded)
-                    : const Placeholder(),
-              ],
-            ),
-            MaterialButton(
-              color: colourScheme.primaryContainer,
-              onPressed: viewBookingCallback,
-              child: Text("View Booking"),
-            ),
+            renderBookingDetails(colourScheme, data)
           ],
         ),
+        error: (err, stack) => ImageNotFound(),
+        loading: () => const CircularProgressIndicator(),
       ),
     );
   }
+
+  Widget renderBookingDetails(ColorScheme colourScheme, List<BookingData> data) {
+    return Positioned(
+      bottom: 60,
+      child: RoundedCard(
+        key: GlobalKey(),
+        child: Padding(
+          padding: const EdgeInsets.all(25.0),
+          child: Column(
+            spacing: 0,
+            children: [
+              TextCard(
+                data: "#${data.first.bookingId}",
+                fontSize: appIsLandscape ? 20 : 15,
+                fontWeight: FontWeight.bold,
+                fontStyle: GoogleFonts
+                    .montserrat()
+                    .fontStyle,
+                fontColour: colourScheme.primary,
+                minFontSize: 10,
+                maxLines: 1,
+                softWrap: true,
+                textAlign: TextAlign.start,
+                textOverflow: TextOverflow.fade,
+              ),
+              TextCard(
+                data: data.first.bookingFirstName,
+                fontSize: appIsLandscape ? 20 : 15,
+                fontWeight: FontWeight.bold,
+                fontStyle: GoogleFonts
+                    .montserrat()
+                    .fontStyle,
+                fontColour: colourScheme.primary,
+                minFontSize: 10,
+                maxLines: 1,
+                softWrap: true,
+                textAlign: TextAlign.start,
+                textOverflow: TextOverflow.fade,
+              ),
+              TextCard(
+                data: data.first.bookingLastName,
+                fontSize: appIsLandscape ? 20 : 15,
+                fontWeight: FontWeight.bold,
+                fontStyle: GoogleFonts
+                    .montserrat()
+                    .fontStyle,
+                fontColour: colourScheme.primary,
+                minFontSize: 10,
+                maxLines: 1,
+                softWrap: true,
+                textAlign: TextAlign.start,
+                textOverflow: TextOverflow.fade,
+              ),
+              TextCard(
+                data: "${data.first.bookingPassengers}",
+                fontSize: appIsLandscape ? 20 : 15,
+                fontWeight: FontWeight.bold,
+                fontStyle: GoogleFonts
+                    .montserrat()
+                    .fontStyle,
+                fontColour: colourScheme.primary,
+                minFontSize: 10,
+                maxLines: 1,
+                softWrap: true,
+                textAlign: TextAlign.start,
+                textOverflow: TextOverflow.fade,
+              ),
+              TextCard(
+                data: "£${data.first.bookingTotalCost}",
+                fontSize: appIsLandscape ? 20 : 15,
+                fontWeight: FontWeight.bold,
+                fontStyle: GoogleFonts
+                    .montserrat()
+                    .fontStyle,
+                fontColour: colourScheme.primary,
+                minFontSize: 10,
+                maxLines: 1,
+                softWrap: true,
+                textAlign: TextAlign.start,
+                textOverflow: TextOverflow.fade,
+              ),
+              Row(
+                children: [
+                  data.first.flightBoardingData == null &&
+                      data.first.flightBoardingData!.isEmpty
+                      ? Icon(Icons.flight_rounded)
+                      : renderDebugErrorCard(),
+                  data.first.hotelBookingData == null &&
+                      data.first.hotelBookingData!.isEmpty
+                      ? Icon(Icons.hotel_rounded)
+                      : renderDebugErrorCard(),
+                  data.first.cruiseBookingData == null &&
+                      data.first.cruiseBookingData!.isEmpty
+                      ? Icon(Icons.directions_boat_rounded)
+                      : renderDebugErrorCard(),
+                ],
+              ),
+              MaterialButton(
+                color: colourScheme.primaryContainer,
+                onPressed: viewBookingCallback,
+                child: Text("View Booking"),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+
+  Card renderDebugErrorCard() {
+    return Card(child: Column(children: [Text("${StackTrace.current}")]));
+  }
+
 }

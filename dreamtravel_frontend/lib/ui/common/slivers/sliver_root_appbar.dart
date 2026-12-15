@@ -1,8 +1,9 @@
 import 'dart:async';
+
 import 'package:fluentui_system_icons/fluentui_system_icons.dart';
-import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../data/sample_data/sample_travel_data.dart';
 import '../buttons/filter_travel_button.dart';
@@ -30,7 +31,7 @@ class _SliverRootAppBarState extends State<SliverRootAppBar> {
 
     return SliverAppBar.large(
       centerTitle: true,
-      expandedHeight: 200,
+      expandedHeight: 150,
       pinned: true,
       floating: true,
       snap: true,
@@ -50,17 +51,6 @@ class _SliverRootAppBarState extends State<SliverRootAppBar> {
                   fontWeight: FontWeight.bold,
                   color: colourScheme.primary,
                 ),
-              ),
-              Gap(10),
-              SearchAnchor(
-                builder: (BuildContext context, SearchController controller) {
-                  return SearchBar(
-                    leading: Icon(FluentIcons.search_12_regular, size: 25.0),
-                    hintText: "Where will you travel next?",
-                    onTap: () => {controller.openView()},
-                  );
-                },
-                suggestionsBuilder: renderSearchSuggestions,
               ),
               Gap(10),
               Row(

@@ -1,10 +1,11 @@
 import 'dart:ui';
+
 import 'package:dreamtravel/logic/navigation/nav_branch.dart';
 import 'package:dreamtravel/ui/common/navigation/nav_screen_model.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:logging/logging.dart';
+import 'package:material_ui/material_ui.dart';
 
 class BottomNavBarScaffold extends StatefulWidget {
   const BottomNavBarScaffold(this.navigationShell, {

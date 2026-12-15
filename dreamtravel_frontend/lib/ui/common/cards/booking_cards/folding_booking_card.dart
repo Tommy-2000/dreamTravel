@@ -1,19 +1,15 @@
 import 'package:dreamtravel/constants/app_values.dart';
 import 'package:dreamtravel/data/booking_data.dart';
 import 'package:dreamtravel/data/placeholder_data.dart';
-import 'package:dreamtravel/data/sample_data/faker_booking_data.dart';
 import 'package:dreamtravel/state/providers/state_providers.dart';
 import 'package:dreamtravel/ui/common/cards/booking_cards/booking_summary_card.dart';
-import 'package:dreamtravel/ui/common/cards/booking_cards/flight_barcode_card.dart';
+import 'package:dreamtravel/ui/common/cards/booking_cards/cruise_booking_card.dart';
 import 'package:dreamtravel/ui/common/cards/booking_cards/folding_card.dart';
-import 'package:dreamtravel/ui/common/cards/booking_cards/hotel_barcode_card.dart';
 import 'package:dreamtravel/ui/common/cards/booking_cards/hotel_booking_card.dart';
-import 'package:dreamtravel/ui/common/cards/booking_cards/tour_booking_card.dart';
-import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
 
+import '../../../../data/sample_data/sample_booking_data.dart';
 import 'flight_boarding_card.dart';
 
 class FoldingBookingCard extends ConsumerStatefulWidget {
@@ -22,7 +18,7 @@ class FoldingBookingCard extends ConsumerStatefulWidget {
   static const double bookingCardClosedHeight = 300;
   final bool bookingIncludesFlight;
   final bool bookingIncludesHotel;
-  final bool bookingIncludesTour;
+  final bool bookingIncludesCruise;
   final bool isAppLandscape;
 
   const FoldingBookingCard({
@@ -30,7 +26,7 @@ class FoldingBookingCard extends ConsumerStatefulWidget {
     required this.renderIndex,
     required this.bookingIncludesFlight,
     required this.bookingIncludesHotel,
-    required this.bookingIncludesTour,
+    required this.bookingIncludesCruise,
     required this.isAppLandscape,
   });
 
@@ -74,7 +70,7 @@ class _FoldingBookingCardState extends ConsumerState<FoldingBookingCard> {
       ),
       childBack: _backCard,
       // Render an empty card widget for the back of the FoldingChild while folding
-      childHeight: 300.0,
+      childHeight: 200.0,
     );
   }
 
@@ -90,7 +86,7 @@ class _FoldingBookingCardState extends ConsumerState<FoldingBookingCard> {
         appIsLandscape: widget.isAppLandscape,
       ),
       childBack: _backCard,
-      childHeight: 300.0,
+      childHeight: 200.0,
     );
   }
 
@@ -106,23 +102,23 @@ class _FoldingBookingCardState extends ConsumerState<FoldingBookingCard> {
         appIsLandscape: widget.isAppLandscape,
       ),
       childBack: _backCard,
-      childHeight: 300.0,
+      childHeight: 200.0,
     );
   }
 
-  FoldingChild renderTourBookingChild(
+  FoldingChild renderCruiseBookingChild(
     BookingData bookingRenderData,
     int foldingChildIndex,
   ) {
     return FoldingChild(
-      childFront: TourBookingCard(
-        tourBookingData: widget.bookingIncludesTour
-            ? bookingRenderData.tourBookingData![foldingChildIndex]
-            : sampleTourBookingDataList[foldingChildIndex],
+      childFront: CruiseBookingCard(
+        cruiseBookingData: widget.bookingIncludesCruise
+            ? bookingRenderData.cruiseBookingData![foldingChildIndex]
+            : sampleCruiseBookingDataList[foldingChildIndex],
         appIsLandscape: widget.isAppLandscape,
       ),
       childBack: _backCard,
-      childHeight: 300.0,
+      childHeight: 200.0,
     );
   }
 
@@ -136,35 +132,38 @@ class _FoldingBookingCardState extends ConsumerState<FoldingBookingCard> {
       renderBookingSummaryChild(bookingRenderData, widget.isAppLandscape),
       renderFlightBookingChild(bookingRenderData, foldingChildIndex),
       renderHotelBookingChild(bookingRenderData, foldingChildIndex),
-      renderTourBookingChild(bookingRenderData, foldingChildIndex),
+      renderCruiseBookingChild(bookingRenderData, foldingChildIndex),
     ];
   }
 
   @override
   Widget build(BuildContext context) {
-    final bookingData = ref.watch(bookingDataProvider);
+    final bookingDataList = ref.watch(bookingDataListProvider);
 
-    return Column(
-      children: [
-        bookingData.when(
-          data: (data) => FoldingCard(
-            cardChildren: renderFoldingCardChildren(
-              data.single,
-              widget.renderIndex,
+    return Card(
+      color: Colors.amber,
+      child: Column(
+        children: [
+          bookingDataList.when(
+            data: (data) => FoldingCard(
+              cardChildren: renderFoldingCardChildren(
+                data.first,
+                widget.renderIndex,
+              ),
+              cardIsOpen: _bookingCardToggled,
+              cardOnTap: () => _foldBookingOnTap(
+                data.first,
+              ), // Navigates to the booking details screen
             ),
-            cardIsOpen: _bookingCardToggled,
-            cardOnTap: () => _foldBookingOnTap(
-              data.single,
-            ), // Navigates to the booking details screen
+            error: (err, stack) => FoldingCard(
+              cardChildren: [],
+              cardIsOpen: _bookingCardToggled,
+              cardOnTap: () => _foldBookingOnTap(bookingDataPlaceholder),
+            ),
+            loading: () => const CircularProgressIndicator(),
           ),
-          error: (err, stack) => FoldingCard(
-            cardChildren: [],
-            cardIsOpen: _bookingCardToggled,
-            cardOnTap: () => _foldBookingOnTap(bookingDataPlaceholder),
-          ),
-          loading: () => const CircularProgressIndicator(),
-        ),
-      ],
+        ],
+      ),
     );
   }
 }

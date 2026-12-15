@@ -12,7 +12,8 @@ targets:
           - lib/data/booking_data.dart
           - lib/data/flight_boarding_data.dart
           - lib/data/hotel_booking_data.dart
-          - lib/data/tour_booking_data.dart
+          - lib/data/cruise_booking_data.dart
           - lib/data/travel_data.dart
           - lib/data/campfire_data.dart
           - lib/data/user_data.dart
+          - lib/data/search_result.dart

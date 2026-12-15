@@ -15,7 +15,7 @@ final sampleTravelDataList = [
     travelTotalCost: 200,
     travelDataIncludesFlight: true,
     travelDataIncludesHotel: true,
-    travelDataIncludesTour: true,
+    travelDataIncludesCruise: true,
   ),
   TravelData(
     travelId: "20991",
@@ -31,7 +31,7 @@ final sampleTravelDataList = [
     travelTotalCost: 200,
     travelDataIncludesFlight: true,
     travelDataIncludesHotel: true,
-    travelDataIncludesTour: true,
+    travelDataIncludesCruise: true,
   ),
   TravelData(
     travelId: "30672",
@@ -47,7 +47,7 @@ final sampleTravelDataList = [
     travelTotalCost: 200,
     travelDataIncludesFlight: true,
     travelDataIncludesHotel: true,
-    travelDataIncludesTour: true,
+    travelDataIncludesCruise: true,
   ),
   TravelData(
     travelId: "57172",
@@ -63,7 +63,7 @@ final sampleTravelDataList = [
     travelTotalCost: 200,
     travelDataIncludesFlight: true,
     travelDataIncludesHotel: true,
-    travelDataIncludesTour: true,
+    travelDataIncludesCruise: true,
   ),
   TravelData(
     travelId: "60132",
@@ -79,7 +79,7 @@ final sampleTravelDataList = [
     travelTotalCost: 200,
     travelDataIncludesFlight: true,
     travelDataIncludesHotel: true,
-    travelDataIncludesTour: true,
+    travelDataIncludesCruise: true,
   ),
   TravelData(
     travelId: "37233",
@@ -95,7 +95,7 @@ final sampleTravelDataList = [
     travelTotalCost: 200,
     travelDataIncludesFlight: true,
     travelDataIncludesHotel: true,
-    travelDataIncludesTour: true,
+    travelDataIncludesCruise: true,
   ),
   TravelData(
     travelId: "66555",
@@ -111,7 +111,7 @@ final sampleTravelDataList = [
     travelTotalCost: 200,
     travelDataIncludesFlight: true,
     travelDataIncludesHotel: true,
-    travelDataIncludesTour: true,
+    travelDataIncludesCruise: true,
   ),
   TravelData(
     travelId: "97416",
@@ -127,7 +127,7 @@ final sampleTravelDataList = [
     travelTotalCost: 200,
     travelDataIncludesFlight: true,
     travelDataIncludesHotel: true,
-    travelDataIncludesTour: true,
+    travelDataIncludesCruise: true,
   ),
   TravelData(
     travelId: "20343",
@@ -143,7 +143,7 @@ final sampleTravelDataList = [
     travelTotalCost: 200,
     travelDataIncludesFlight: true,
     travelDataIncludesHotel: true,
-    travelDataIncludesTour: true,
+    travelDataIncludesCruise: true,
   ),
   TravelData(
     travelId: "65422",
@@ -159,7 +159,7 @@ final sampleTravelDataList = [
     travelTotalCost: 200,
     travelDataIncludesFlight: true,
     travelDataIncludesHotel: true,
-    travelDataIncludesTour: true,
+    travelDataIncludesCruise: true,
   ),
   TravelData(
     travelId: "99532",
@@ -175,7 +175,7 @@ final sampleTravelDataList = [
     travelTotalCost: 200,
     travelDataIncludesFlight: true,
     travelDataIncludesHotel: true,
-    travelDataIncludesTour: true,
+    travelDataIncludesCruise: true,
   ),
   TravelData(
     travelId: "56082",
@@ -191,7 +191,7 @@ final sampleTravelDataList = [
     travelTotalCost: 200,
     travelDataIncludesFlight: true,
     travelDataIncludesHotel: true,
-    travelDataIncludesTour: true,
+    travelDataIncludesCruise: true,
   ),
   TravelData(
     travelId: "71356",
@@ -207,7 +207,7 @@ final sampleTravelDataList = [
     travelTotalCost: 200,
     travelDataIncludesFlight: true,
     travelDataIncludesHotel: true,
-    travelDataIncludesTour: true,
+    travelDataIncludesCruise: true,
   ),
   TravelData(
     travelId: "13911",
@@ -223,7 +223,7 @@ final sampleTravelDataList = [
     travelTotalCost: 200,
     travelDataIncludesFlight: true,
     travelDataIncludesHotel: true,
-    travelDataIncludesTour: true,
+    travelDataIncludesCruise: true,
   ),
   TravelData(
     travelId: "80328",
@@ -239,7 +239,7 @@ final sampleTravelDataList = [
     travelTotalCost: 200,
     travelDataIncludesFlight: true,
     travelDataIncludesHotel: true,
-    travelDataIncludesTour: true,
+    travelDataIncludesCruise: true,
   ),
   TravelData(
     travelId: "80328",
@@ -255,6 +255,6 @@ final sampleTravelDataList = [
     travelTotalCost: 200,
     travelDataIncludesFlight: true,
     travelDataIncludesHotel: true,
-    travelDataIncludesTour: true,
+    travelDataIncludesCruise: true,
   ),
 ];

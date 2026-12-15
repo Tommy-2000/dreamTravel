@@ -1,6 +1,6 @@
 import 'dart:math';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class FoldingCard extends StatefulWidget {
   final List<FoldingChild> cardChildren;
@@ -86,18 +86,7 @@ class _FoldingCardState extends State<FoldingCard>
   @override
   Widget build(BuildContext context) {
     return Card(
-      child: Container(
-        decoration: BoxDecoration(
-          boxShadow: [
-            BoxShadow(
-              color: Colors.black.withValues(alpha: .1),
-              blurRadius: 10,
-              spreadRadius: 1,
-            ),
-          ],
-        ),
-        child: _renderFoldingChild(0),
-      ),
+      child: _renderFoldingChild(0),
     );
   }
 

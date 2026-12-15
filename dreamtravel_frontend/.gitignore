@@ -55,3 +55,5 @@ app.*.map.json
 
 # Ignore the Codemagic CI/CD file until the next commit
 codemagic.yaml
+# Widget Preview related
+.widget_preview/

@@ -19,7 +19,7 @@ _TravelData _$TravelDataFromJson(Map<String, dynamic> json) => _TravelData(
   travelTotalCost: (json['travelTotalCost'] as num).toDouble(),
   travelDataIncludesFlight: json['travelDataIncludesFlight'] as bool,
   travelDataIncludesHotel: json['travelDataIncludesHotel'] as bool,
-  travelDataIncludesTour: json['travelDataIncludesTour'] as bool,
+  travelDataIncludesCruise: json['travelDataIncludesCruise'] as bool,
 );
 
 Map<String, dynamic> _$TravelDataToJson(_TravelData instance) =>
@@ -36,5 +36,5 @@ Map<String, dynamic> _$TravelDataToJson(_TravelData instance) =>
       'travelTotalCost': instance.travelTotalCost,
       'travelDataIncludesFlight': instance.travelDataIncludesFlight,
       'travelDataIncludesHotel': instance.travelDataIncludesHotel,
-      'travelDataIncludesTour': instance.travelDataIncludesTour,
+      'travelDataIncludesCruise': instance.travelDataIncludesCruise,
     };

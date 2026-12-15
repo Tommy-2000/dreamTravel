@@ -1,12 +1,11 @@
 import 'package:dreamtravel/data/travel_data.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
+import 'cruise_booking_data.dart';
 import 'flight_boarding_data.dart';
 import 'hotel_booking_data.dart';
-import 'tour_booking_data.dart';
 
 part 'booking_data.freezed.dart';
-
 part 'booking_data.g.dart';
 
 @freezed
@@ -16,13 +15,15 @@ abstract class BookingData with _$BookingData {
     required String bookingFirstName,
     required String bookingLastName,
     required int bookingPassengers,
-    required double bookingPrice,
+    required double bookingTotalCost,
     required TravelData travelData,
-    required List<FlightBoardingData>? flightBoardingData,
-    required List<HotelBookingData>? hotelBookingData,
-    required List<TourBookingData>? tourBookingData,
+    @Default([]) List<FlightBoardingData>? flightBoardingData,
+    @Default([]) List<HotelBookingData>? hotelBookingData,
+    @Default([]) List<CruiseBookingData>? cruiseBookingData,
   }) = _BookingData;
 
-  factory BookingData.fromJson(Map<String, Object?> json) =>
-      _$BookingDataFromJson(json);
+
+  factory BookingData.fromJson(Map<String, dynamic> json) => _$BookingDataFromJson(json);
+
+
 }

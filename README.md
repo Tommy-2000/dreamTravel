@@ -12,9 +12,9 @@
 
 ## Pages
 
-- Explore - Users can search for trips and find flights, hotels, travel experiences and personalised trip itineraries (called Adventure Cards).
+- Explore - Users can search for trips and find flights, hotels, cruises and personalised trip itineraries (called Adventure Cards).
 - Campfire - Social media space for sharing custom adventures, photos, videos and locations with other travellers.
-- Bookings - Users can manage their upcoming and past bookings for flights and hotels.
+- Bookings - Users can manage their upcoming and past bookings for flights, hotels and cruises.
 - Diary - Users can build a personal diary with photos, stickers, text and free drawing.
 - User - Users can manage their personal preferences and their overall travel account.
 
@@ -24,12 +24,12 @@
 - Personalised Adventure Cards can be created by a travel agency and shared as weekly recommendations through the Explore page.
 - Travel diary that users can use to store photos, stickers, text and drawings for each trip. Social Cards and Adventure Cards that they publish on the Campfire page can be added to their personal travel diary here.
 - Photos and videos can be added to an Adventure Card and shared amongst others through the Campfire page. User experinces are published as Social Cards (consisting of one photo) and trip itineraries that users create are published as Adventure Cards (consisting of up to six photos).
-- Users can turn their Adventure Cards into bookable experiences and share them with others to book. For example, users can create a bookable experience with a minimum of three key areas, hotels and car rentals can also be added to a bookable Adventure Card that is then shared through the Campfire page.
+- Users can turn their Adventure Cards into bookable experiences and share them with others to book. For example, users can create a bookable experience with a minimum of three key areas, hotels and cruises can also be added to a bookable Adventure Card that can then be shared through the Campfire page with other users.
 - User can take photos directly through the app without switching to the camera app.
 
 ## Project Motivation
 
-This project was developed as a "full-stack" improvement on the TravelHopper Android project that I initially developed at university (See: https://github.com/Tommy-2000/TravelHopper_Android) and to demonstrate my experience with web and mobile app development with Flutter as well as back-end, cloud-based API development with Spring Boot and Microsoft Azure. I am looking to make this flight and hotel booking platform more 'personalised' based on the user's own travel experiences and the experiences of others. I am looking into adding new features that best place this idea of a social media platform with travel booking features into practice. A portal for travel agencies is also planned alongside this later on. If you have any other suggestions for new features that could be added to my project, create a PR with the features you recommend and share it with me on [dreamdev.tommy.2000@outlook.com](dreamdev.tommy.2000@outlook.com).
+This project was developed as a "full-stack" improvement on the TravelHopper Android project that I initially developed at university (See: https://github.com/Tommy-2000/TravelHopper_Android) and to demonstrate my experience with web and mobile app development with Flutter as well as back-end, cloud-based API development with Spring Boot and Microsoft Azure. I am looking to make this travel booking platform more 'personalised' based on the user's own travel experiences and the experiences of others. I am looking into adding new features that best place this idea of a social media platform with travel booking features into practice. A portal for travel agencies is also planned alongside this later on (for now Strapi is a strong CMS for Flutter-based applications). If you have any other suggestions for new features that could be added to my project, create a PR with the features you recommend and share it with me on [dreamdev.tommy.2000@outlook.com](dreamdev.tommy.2000@outlook.com).
 
 ## Flutter Features
 
@@ -54,6 +54,9 @@ This project was developed as a "full-stack" improvement on the TravelHopper And
 - Spring Security - Used for securing and authenticating users on specific routes and services.
 
 - PostgreSQL - Used as the database for both relational and vector-embedded data.
+
+- Strapi CMS - Used for travel agencies to publish custom made trips on the Explore and Search page, manage bookings and other content on the front-end.
+
 
 
 ## Important Note Regarding The Amadeus Self-Service API

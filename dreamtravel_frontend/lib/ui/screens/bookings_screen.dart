@@ -1,19 +1,16 @@
-import 'package:dreamtravel/constants/app_values.dart';
 import 'package:dreamtravel/data/booking_data.dart';
 import 'package:dreamtravel/state/bookings_event.dart';
 import 'package:dreamtravel/state/bookings_state.dart';
-import 'package:dreamtravel/state/providers/state_providers.dart';
 import 'package:dreamtravel/ui/common/cards/booking_cards/folding_booking_card.dart';
 import 'package:dreamtravel/ui/common/cards/create_booking_card.dart';
 import 'package:dreamtravel/ui/common/slivers/sliver_header_delegate.dart';
-import 'package:flutter/rendering.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:gap/gap.dart';
-
-import 'package:flutter/material.dart';
 import 'package:flutter_staggered_grid_view/flutter_staggered_grid_view.dart';
+import 'package:gap/gap.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:material_ui/material_ui.dart';
 
+import '../common/responsive_render.dart';
 import '../common/slivers/sliver_root_appbar.dart';
 
 class BookingsScreen extends ConsumerStatefulWidget
@@ -25,30 +22,14 @@ class BookingsScreen extends ConsumerStatefulWidget
 }
 
 class _BookingsScreenState extends ConsumerState<BookingsScreen> {
-  bool landscapeWindow = false;
-  bool foldableWindow = false;
+  late ResponsiveRender _responsiveRender;
+  late ScrollController _bookingsScrollController;
 
   bool filterButtonToggled = false;
 
   bool showFlightBookings = false;
   bool showHotelBookings = false;
-  bool showTourBookings = false;
-
-  @override
-  void initState() {
-    super.initState();
-    showFlightBookings = true;
-    showHotelBookings = false;
-    showTourBookings = false;
-  }
-
-  @override
-  void didChangeDependencies() {
-    super.didChangeDependencies();
-    // Check the width of the window using MediaQuery if greater than 800 in a state change
-    final double windowWidth = MediaQuery.of(context).size.width;
-    landscapeWindow = windowWidth > 800;
-  }
+  bool showCruiseBookings = false;
 
   SliverPersistentHeader paintSliverHeader(String sliverHeaderText) {
     return SliverPersistentHeader(
@@ -75,64 +56,29 @@ class _BookingsScreenState extends ConsumerState<BookingsScreen> {
     );
   }
 
-  @override
-  Widget build(BuildContext context) {
-    // Listen in to state changes in the bookingDataList before rendering or rerendering any components
-    final asyncBookingDataList = widget.watchBookingDataList(ref);
-
-    // paintSliverHeader("Recent Bookings");
-
-    return CustomScrollView(
-      // Should improve rendering performance
-    scrollCacheExtent: ScrollCacheExtent.viewport(100),
-      slivers: <Widget>[
-        SliverRootAppBar(
-          sliverRootTitle: "Bookings",
-          sliverRootFilterButtonToggled: false,
-        ),
-        SliverToBoxAdapter(child: Gap(10)),
-        SliverToBoxAdapter(
-          child: CreateBookingCard(appIsLandscape: landscapeWindow),
-        ),
-        // Pass the async list from the screen's state future provider prior to rendering the grid
-        renderBookingsGrid(asyncBookingDataList),
-      ],
-    );
-  }
-
   RenderObjectWidget renderBookingsGrid(
     AsyncValue<List<BookingData>> asyncBookingDataList,
   ) {
-    return switch (asyncBookingDataList) {
-      AsyncData(:final value) => SliverGrid(
-        gridDelegate: landscapeWindow
-            ? paintLandscapeQuiltedGridDelegate() // If the device is landscape, switch the delegate method to render a landscape grid
-            : paintPortraitQuiltedGridDelegate(),
-        // Otherwise, render a portrait grid
-        delegate: renderSliverChildrenBuilder(
-          value,
-        ), // Render the children components as Sliver widgets within the SliverGrid
-      ),
-      AsyncLoading() => SliverToBoxAdapter(
-        child: const Center(child: CircularProgressIndicator()),
-      ),
-      AsyncError() => SliverToBoxAdapter(
-        child: Card(
-          child: Column(
-            children: [
-              Text(
-                "Error rendering booking data, see StackTrace below",
-                style: GoogleFonts.montserrat(
-                  fontSize: 10,
-                  fontWeight: FontWeight.bold,
-                ),
-              ),
-              Text("${StackTrace.current}"),
-            ],
-          ),
-        ),
-      ),
-    };
+    switch (asyncBookingDataList) {
+      case AsyncData(:final value):
+        return SliverGrid(
+          gridDelegate:
+              _responsiveRender.screenIsExtraLarge &&
+                  _responsiveRender.screenIsLarge &&
+                  _responsiveRender.screenIsMedium
+              ? paintLandscapeQuiltedGridDelegate() // If the device is landscape, switch the delegate method to render a landscape grid
+              : paintPortraitQuiltedGridDelegate(),
+          // Otherwise, render a portrait grid
+          delegate: renderSliverChildrenBuilder(
+              value), // Render the children components as Sliver widgets within the SliverGrid
+        );
+      case AsyncLoading():
+        return SliverToBoxAdapter(
+          child: const Center(child: CircularProgressIndicator()),
+        );
+      case AsyncError():
+        return renderDebugErrorCard();
+    }
   }
 
   SliverChildBuilderDelegate renderSliverChildrenBuilder(
@@ -142,7 +88,7 @@ class _BookingsScreenState extends ConsumerState<BookingsScreen> {
       addAutomaticKeepAlives: false,
       addRepaintBoundaries: false,
       (context, index) {
-        return renderBookingCard(bookingDataList, index);
+        return renderBookingCard(bookingDataList, 1); //
       },
       childCount: bookingDataList.length,
     );
@@ -155,9 +101,15 @@ class _BookingsScreenState extends ConsumerState<BookingsScreen> {
           bookingDataList[renderIndex].travelData.travelDataIncludesFlight,
       bookingIncludesHotel:
           bookingDataList[renderIndex].travelData.travelDataIncludesHotel,
-      bookingIncludesTour:
-          bookingDataList[renderIndex].travelData.travelDataIncludesTour,
+      bookingIncludesCruise:
+          bookingDataList[renderIndex].travelData.travelDataIncludesCruise,
       isAppLandscape: false,
+    );
+  }
+
+  RenderObjectWidget renderDebugErrorCard() {
+    return SliverToBoxAdapter(
+      child: Card(child: Column(children: [Text("${StackTrace.current}")])),
     );
   }
 
@@ -171,12 +123,66 @@ class _BookingsScreenState extends ConsumerState<BookingsScreen> {
 
   SliverQuiltedGridDelegate paintLandscapeQuiltedGridDelegate() {
     return SliverQuiltedGridDelegate(
-      crossAxisCount: 48,
+      crossAxisCount: 64,
       repeatPattern: QuiltedGridRepeatPattern.same,
       pattern: [
         QuiltedGridTile(32, 16),
         QuiltedGridTile(32, 16),
         QuiltedGridTile(32, 16),
+        QuiltedGridTile(32, 16),
+        QuiltedGridTile(32, 16),
+        QuiltedGridTile(32, 16),
+        QuiltedGridTile(32, 16),
+        QuiltedGridTile(32, 16),
+      ],
+    );
+  }
+
+  @override
+  void initState() {
+    super.initState();
+    showFlightBookings = true;
+    showHotelBookings = false;
+    showCruiseBookings = false;
+    _bookingsScrollController = ScrollController();
+  }
+
+  @override
+  void dispose() {
+    super.dispose();
+    _bookingsScrollController.dispose();
+  }
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    // ResponsiveRender notifies this screen if any responsive screen changes are detected
+    _responsiveRender = ResponsiveRender(context);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    // Listen in to state changes in the bookingDataList before rendering or rerendering any components
+    final asyncBookingDataList = widget.watchBookingDataList(ref);
+
+    // paintSliverHeader("Recent Bookings");
+
+    return CustomScrollView(
+      // Should improve rendering performance
+      scrollCacheExtent: ScrollCacheExtent.viewport(100),
+      slivers: <Widget>[
+        SliverRootAppBar(
+          sliverRootTitle: "Bookings",
+          sliverRootFilterButtonToggled: false,
+        ),
+        SliverToBoxAdapter(child: Gap(10)),
+        SliverToBoxAdapter(
+          child: CreateBookingCard(
+
+          ),
+        ),
+        // Pass the async list from the screen's state future provider prior to rendering the grid
+        renderBookingsGrid(asyncBookingDataList),
       ],
     );
   }

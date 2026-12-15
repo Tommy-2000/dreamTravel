@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'onboarding_slide_1.dart';
 import 'onboarding_slide_2.dart';

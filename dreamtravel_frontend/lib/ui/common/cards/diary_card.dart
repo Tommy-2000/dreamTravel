@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class DiaryCard extends StatefulWidget {
   const DiaryCard({super.key});

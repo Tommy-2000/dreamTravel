@@ -1,4 +1,3 @@
-import 'dart:async';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -17,7 +16,7 @@ class SearchDataNotifier extends Notifier<List> {
                 searchElement['travelCountry'] ||
                 searchElement['flightDestination'] ||
                 searchElement['hotelName'] ||
-                searchElement['tourName'].toString().toLowerCase().contains(
+                searchElement['cruiseName'].toString().toLowerCase().contains(
                   searchQuery.toString().toLowerCase(),
                 ),
           )

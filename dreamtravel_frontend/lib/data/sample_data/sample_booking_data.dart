@@ -1,18 +1,18 @@
 import 'dart:math';
 
 import 'package:dreamtravel/data/booking_data.dart';
+import 'package:dreamtravel/data/cruise_booking_data.dart';
 import 'package:dreamtravel/data/flight_boarding_data.dart';
 import 'package:dreamtravel/data/hotel_booking_data.dart';
-import 'package:dreamtravel/data/tour_booking_data.dart';
 import 'package:dreamtravel/data/travel_data.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 final sampleBookingDataList = [
   BookingData(
     bookingId: Random().nextInt(10000).toString(),
     bookingFirstName: "flightBookingName",
     bookingLastName: "flightBookingLocation",
-    bookingPrice: 340.00,
+    bookingTotalCost: 340.00,
     bookingPassengers: 3,
     travelData: TravelData(
       travelId: Random().nextInt(10000).toString(),
@@ -28,17 +28,17 @@ final sampleBookingDataList = [
       travelTotalCost: 200,
       travelDataIncludesFlight: true,
       travelDataIncludesHotel: true,
-      travelDataIncludesTour: true,
+      travelDataIncludesCruise: true,
     ),
     flightBoardingData: sampleFlightBoardingDataList,
     hotelBookingData: sampleHotelBookingDataList,
-    tourBookingData: sampleTourBookingDataList,
+    cruiseBookingData: sampleCruiseBookingDataList,
   ),
   BookingData(
     bookingId: Random().nextInt(10000).toString(),
     bookingFirstName: "flightBookingName",
     bookingLastName: "flightBookingLocation",
-    bookingPrice: 340.00,
+    bookingTotalCost: 340.00,
     bookingPassengers: 3,
     travelData: TravelData(
       travelId: Random().nextInt(10000).toString(),
@@ -54,17 +54,17 @@ final sampleBookingDataList = [
       travelTotalCost: 200,
       travelDataIncludesFlight: true,
       travelDataIncludesHotel: true,
-      travelDataIncludesTour: true,
+      travelDataIncludesCruise: true,
     ),
     flightBoardingData: sampleFlightBoardingDataList,
     hotelBookingData: sampleHotelBookingDataList,
-    tourBookingData: sampleTourBookingDataList,
+    cruiseBookingData: sampleCruiseBookingDataList,
   ),
   BookingData(
     bookingId: Random().nextInt(10000).toString(),
     bookingFirstName: "flightBookingName",
     bookingLastName: "flightBookingLocation",
-    bookingPrice: 340.00,
+    bookingTotalCost: 340.00,
     bookingPassengers: 3,
     travelData: TravelData(
       travelId: Random().nextInt(10000).toString(),
@@ -80,17 +80,17 @@ final sampleBookingDataList = [
       travelTotalCost: 200,
       travelDataIncludesFlight: true,
       travelDataIncludesHotel: true,
-      travelDataIncludesTour: true,
+      travelDataIncludesCruise: true,
     ),
     flightBoardingData: sampleFlightBoardingDataList,
     hotelBookingData: sampleHotelBookingDataList,
-    tourBookingData: sampleTourBookingDataList,
+    cruiseBookingData: sampleCruiseBookingDataList,
   ),
   BookingData(
     bookingId: Random().nextInt(10000).toString(),
     bookingFirstName: "flightBookingName",
     bookingLastName: "flightBookingLocation",
-    bookingPrice: 340.00,
+    bookingTotalCost: 340.00,
     bookingPassengers: 3,
     travelData: TravelData(
       travelId: Random().nextInt(10000).toString(),
@@ -106,17 +106,17 @@ final sampleBookingDataList = [
       travelTotalCost: 200,
       travelDataIncludesFlight: true,
       travelDataIncludesHotel: true,
-      travelDataIncludesTour: true,
+      travelDataIncludesCruise: true,
     ),
     flightBoardingData: sampleFlightBoardingDataList,
     hotelBookingData: sampleHotelBookingDataList,
-    tourBookingData: sampleTourBookingDataList,
+    cruiseBookingData: sampleCruiseBookingDataList,
   ),
   BookingData(
     bookingId: Random().nextInt(10000).toString(),
     bookingFirstName: "flightBookingName",
     bookingLastName: "flightBookingLocation",
-    bookingPrice: 340.00,
+    bookingTotalCost: 340.00,
     bookingPassengers: 3,
     travelData: TravelData(
       travelId: Random().nextInt(10000).toString(),
@@ -132,11 +132,11 @@ final sampleBookingDataList = [
       travelTotalCost: 200,
       travelDataIncludesFlight: true,
       travelDataIncludesHotel: true,
-      travelDataIncludesTour: true,
+      travelDataIncludesCruise: true,
     ),
     flightBoardingData: sampleFlightBoardingDataList,
     hotelBookingData: sampleHotelBookingDataList,
-    tourBookingData: sampleTourBookingDataList,
+    cruiseBookingData: sampleCruiseBookingDataList,
   ),
 ];
 
@@ -326,60 +326,55 @@ final sampleHotelBookingDataList = [
   ),
 ];
 
-final sampleTourBookingDataList = [
-  TourBookingData(
-    tourBookingNumber: Random().nextInt(10000).toString(),
-    tourName: "Peter Sanders",
-    tourStartTime: DateTime.parse("20260912"),
-    tourDate: TimeOfDay.fromDateTime(DateTime.parse("20260912")).toString(),
-    tourEndTime: DateTime.parse("20260912"),
-    tourGuideFullName: "tourGuideFullName",
-    tourGroup: 1,
-    tourLocation: "tourLocation",
-    languageInterpreterIncluded: true,
+final sampleCruiseBookingDataList = [
+  CruiseBookingData(
+    cruiseBookingNumber: Random().nextInt(10000).toString(),
+    cruiseLinerName: "Peter Sanders",
+    cruiseShipName: "DreamSail",
+    cruiseDepartureTime: DateTime.parse("20260912"),
+    cruiseArrivalTime: DateTime.parse("20260912"),
+    cruiseModelNumber: 34023948023,
+    cruiseDepartureLocation: "tourLocation",
+    cruiseArrivalLocation: "tourLocation",
   ),
-  TourBookingData(
-    tourBookingNumber: Random().nextInt(10000).toString(),
-    tourName: "Peter Sanders",
-    tourStartTime: DateTime.parse("20260912"),
-    tourDate: TimeOfDay.fromDateTime(DateTime.parse("20260912")).toString(),
-    tourEndTime: DateTime.parse("20260912"),
-    tourGuideFullName: "tourGuideFullName",
-    tourGroup: 1,
-    tourLocation: "tourLocation",
-    languageInterpreterIncluded: true,
+  CruiseBookingData(
+    cruiseBookingNumber: Random().nextInt(10000).toString(),
+    cruiseLinerName: "Peter Sanders",
+    cruiseShipName: "DreamSail",
+    cruiseDepartureTime: DateTime.parse("20260912"),
+    cruiseArrivalTime: DateTime.parse("20260912"),
+    cruiseModelNumber: 34023948023,
+    cruiseDepartureLocation: "tourLocation",
+    cruiseArrivalLocation: "tourLocation",
   ),
-  TourBookingData(
-    tourBookingNumber: Random().nextInt(10000).toString(),
-    tourName: "Peter Sanders",
-    tourStartTime: DateTime.parse("20260912"),
-    tourDate: TimeOfDay.fromDateTime(DateTime.parse("20260912")).toString(),
-    tourEndTime: DateTime.parse("20260912"),
-    tourGuideFullName: "tourGuideFullName",
-    tourGroup: 1,
-    tourLocation: "tourLocation",
-    languageInterpreterIncluded: true,
+  CruiseBookingData(
+    cruiseBookingNumber: Random().nextInt(10000).toString(),
+    cruiseLinerName: "Peter Sanders",
+    cruiseShipName: "DreamSail",
+    cruiseDepartureTime: DateTime.parse("20260912"),
+    cruiseArrivalTime: DateTime.parse("20260912"),
+    cruiseModelNumber: 34023948023,
+    cruiseDepartureLocation: "tourLocation",
+    cruiseArrivalLocation: "tourLocation",
   ),
-  TourBookingData(
-    tourBookingNumber: Random().nextInt(10000).toString(),
-    tourName: "Peter Sanders",
-    tourStartTime: DateTime.parse("20260912"),
-    tourDate: TimeOfDay.fromDateTime(DateTime.parse("20260912")).toString(),
-    tourEndTime: DateTime.parse("20260912"),
-    tourGuideFullName: "tourGuideFullName",
-    tourGroup: 1,
-    tourLocation: "tourLocation",
-    languageInterpreterIncluded: true,
+  CruiseBookingData(
+    cruiseBookingNumber: Random().nextInt(10000).toString(),
+    cruiseLinerName: "Peter Sanders",
+    cruiseShipName: "DreamSail",
+    cruiseDepartureTime: DateTime.parse("20260912"),
+    cruiseArrivalTime: DateTime.parse("20260912"),
+    cruiseModelNumber: 34023948023,
+    cruiseDepartureLocation: "tourLocation",
+    cruiseArrivalLocation: "tourLocation",
   ),
-  TourBookingData(
-    tourBookingNumber: Random().nextInt(10000).toString(),
-    tourName: "Peter Sanders",
-    tourStartTime: DateTime.parse("20260912"),
-    tourDate: TimeOfDay.fromDateTime(DateTime.parse("20260912")).toString(),
-    tourEndTime: DateTime.parse("20260912"),
-    tourGuideFullName: "tourGuideFullName",
-    tourGroup: 1,
-    tourLocation: "tourLocation",
-    languageInterpreterIncluded: true,
+  CruiseBookingData(
+    cruiseBookingNumber: Random().nextInt(10000).toString(),
+    cruiseLinerName: "Peter Sanders",
+    cruiseShipName: "DreamSail",
+    cruiseDepartureTime: DateTime.parse("20260912"),
+    cruiseArrivalTime: DateTime.parse("20260912"),
+    cruiseModelNumber: 34023948023,
+    cruiseDepartureLocation: "tourLocation",
+    cruiseArrivalLocation: "tourLocation",
   ),
 ];

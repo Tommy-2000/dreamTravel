@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import 'package:go_router/src/misc/errors.dart';
+import 'package:material_ui/material_ui.dart';
 
 class NotFoundScreen extends StatefulWidget {
   const NotFoundScreen({super.key, required this.goRouterException});

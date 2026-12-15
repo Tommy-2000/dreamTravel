@@ -2,25 +2,20 @@ import 'package:cached_network_image/cached_network_image.dart';
 import 'package:cached_network_image_platform_interface/cached_network_image_platform_interface.dart';
 import 'package:dreamtravel/constants/app_values.dart';
 import 'package:dreamtravel/ui/common/cards/text_card.dart';
-import 'package:flutter/material.dart';
+import 'package:dreamtravel/ui/common/responsive_render.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../image_not_found.dart';
 
 class CreateBookingCard extends StatefulWidget {
-  final bool appIsLandscape;
-
-  const CreateBookingCard({super.key, required this.appIsLandscape});
+  const CreateBookingCard({super.key});
 
   @override
   State<CreateBookingCard> createState() => _CreateBookingCardState();
 }
 
-Widget cardImage(
-  BuildContext context,
-  GlobalKey cardBackgroundKey,
-  bool isAppLandscape,
-) {
+Widget cardImage(BuildContext context, GlobalKey cardBackgroundKey) {
   return CachedNetworkImage(
     key: cardBackgroundKey,
     height: 250,
@@ -37,7 +32,7 @@ Widget cardImage(
   );
 }
 
-Widget cardText(ColorScheme colourScheme, bool isAppLandscape) {
+Widget cardText(ColorScheme colourScheme, ResponsiveRender responsive) {
   return Positioned(
     bottom: 15,
     right: 15,
@@ -51,7 +46,7 @@ Widget cardText(ColorScheme colourScheme, bool isAppLandscape) {
           children: [
             TextCard(
               data: "Start A New Adventure!",
-              fontSize: isAppLandscape ? 25 : 20,
+              fontSize: responsive.screenIsExtraLarge ? 25 : 20,
               fontWeight: FontWeight.bold,
               fontStyle: GoogleFonts.montserrat().fontStyle,
               fontColour: colourScheme.primary,
@@ -69,6 +64,25 @@ Widget cardText(ColorScheme colourScheme, bool isAppLandscape) {
 }
 
 class _CreateBookingCardState extends State<CreateBookingCard> {
+  late ResponsiveRender _responsiveRender;
+
+  @override
+  void initState() {
+    super.initState();
+  }
+
+  @override
+  void dispose() {
+    super.dispose();
+  }
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    // ResponsiveRender notifies this screen if any responsive screen changes are detected
+    _responsiveRender = ResponsiveRender(context);
+  }
+
   @override
   Widget build(BuildContext context) {
     final colourScheme = Theme.of(context).colorScheme;
@@ -81,8 +95,8 @@ class _CreateBookingCardState extends State<CreateBookingCard> {
           onTap: () => {},
           child: Stack(
             children: [
-              cardImage(context, GlobalKey(), widget.appIsLandscape),
-              cardText(colourScheme, widget.appIsLandscape),
+              cardImage(context, GlobalKey()),
+              cardText(colourScheme, _responsiveRender),
             ],
           ),
         ),

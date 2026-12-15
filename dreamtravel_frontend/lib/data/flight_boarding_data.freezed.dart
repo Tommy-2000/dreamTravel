@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'flight_boarding_data.dart';
@@ -9,6 +9,7 @@ part of 'flight_boarding_data.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,81 @@ $FlightBoardingDataCopyWith<FlightBoardingData> get copyWith => _$FlightBoarding
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is FlightBoardingData&&(identical(other.flightBoardingNumber, flightBoardingNumber) || other.flightBoardingNumber == flightBoardingNumber)&&(identical(other.flightPassengerName, flightPassengerName) || other.flightPassengerName == flightPassengerName)&&(identical(other.flightOrigin, flightOrigin) || other.flightOrigin == flightOrigin)&&(identical(other.flightDestination, flightDestination) || other.flightDestination == flightDestination)&&(identical(other.flightDepartureTime, flightDepartureTime) || other.flightDepartureTime == flightDepartureTime)&&(identical(other.flightBoardingTime, flightBoardingTime) || other.flightBoardingTime == flightBoardingTime)&&(identical(other.flightBoardingDay, flightBoardingDay) || other.flightBoardingDay == flightBoardingDay)&&(identical(other.flightArrivalTime, flightArrivalTime) || other.flightArrivalTime == flightArrivalTime)&&(identical(other.flightGate, flightGate) || other.flightGate == flightGate)&&(identical(other.flightZone, flightZone) || other.flightZone == flightZone)&&(identical(other.flightPassengerSeat, flightPassengerSeat) || other.flightPassengerSeat == flightPassengerSeat)&&(identical(other.flightPassengerClass, flightPassengerClass) || other.flightPassengerClass == flightPassengerClass)&&(identical(other.flightPassengers, flightPassengers) || other.flightPassengers == flightPassengers)&&(identical(other.flightNumber, flightNumber) || other.flightNumber == flightNumber)&&(identical(other.flightDuration, flightDuration) || other.flightDuration == flightDuration));
+  final _this = this as FlightBoardingData;
+  return identical(this, other) ||
+      (other.runtimeType == runtimeType && other is FlightBoardingData &&
+          (identical(other.flightBoardingNumber, _this.flightBoardingNumber) ||
+              other.flightBoardingNumber == _this.flightBoardingNumber) &&
+          (identical(other.flightPassengerName, _this.flightPassengerName) ||
+              other.flightPassengerName == _this.flightPassengerName) &&
+          (identical(other.flightOrigin, _this.flightOrigin) ||
+              other.flightOrigin == _this.flightOrigin) &&
+          (identical(other.flightDestination, _this.flightDestination) ||
+              other.flightDestination == _this.flightDestination) &&
+          (identical(other.flightDepartureTime, _this.flightDepartureTime) ||
+              other.flightDepartureTime == _this.flightDepartureTime) &&
+          (identical(other.flightBoardingTime, _this.flightBoardingTime) ||
+              other.flightBoardingTime == _this.flightBoardingTime) &&
+          (identical(other.flightBoardingDay, _this.flightBoardingDay) ||
+              other.flightBoardingDay == _this.flightBoardingDay) &&
+          (identical(other.flightArrivalTime, _this.flightArrivalTime) ||
+              other.flightArrivalTime == _this.flightArrivalTime) &&
+          (identical(other.flightGate, _this.flightGate) ||
+              other.flightGate == _this.flightGate) &&
+          (identical(other.flightZone, _this.flightZone) ||
+              other.flightZone == _this.flightZone) &&
+          (identical(other.flightPassengerSeat, _this.flightPassengerSeat) ||
+              other.flightPassengerSeat == _this.flightPassengerSeat) &&
+          (identical(other.flightPassengerClass, _this.flightPassengerClass) ||
+              other.flightPassengerClass == _this.flightPassengerClass) &&
+          (identical(other.flightPassengers, _this.flightPassengers) ||
+              other.flightPassengers == _this.flightPassengers) &&
+          (identical(other.flightNumber, _this.flightNumber) ||
+              other.flightNumber == _this.flightNumber) &&
+          (identical(other.flightDuration, _this.flightDuration) ||
+              other.flightDuration == _this.flightDuration));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,flightBoardingNumber,flightPassengerName,flightOrigin,flightDestination,flightDepartureTime,flightBoardingTime,flightBoardingDay,flightArrivalTime,flightGate,flightZone,flightPassengerSeat,flightPassengerClass,flightPassengers,flightNumber,flightDuration);
+int get hashCode {
+  final _this = this as FlightBoardingData;
+  return Object.hash(
+      runtimeType,
+      _this.flightBoardingNumber,
+      _this.flightPassengerName,
+      _this.flightOrigin,
+      _this.flightDestination,
+      _this.flightDepartureTime,
+      _this.flightBoardingTime,
+      _this.flightBoardingDay,
+      _this.flightArrivalTime,
+      _this.flightGate,
+      _this.flightZone,
+      _this.flightPassengerSeat,
+      _this.flightPassengerClass,
+      _this.flightPassengers,
+      _this.flightNumber,
+      _this.flightDuration);
+}
 
 @override
 String toString() {
-  return 'FlightBoardingData(flightBoardingNumber: $flightBoardingNumber, flightPassengerName: $flightPassengerName, flightOrigin: $flightOrigin, flightDestination: $flightDestination, flightDepartureTime: $flightDepartureTime, flightBoardingTime: $flightBoardingTime, flightBoardingDay: $flightBoardingDay, flightArrivalTime: $flightArrivalTime, flightGate: $flightGate, flightZone: $flightZone, flightPassengerSeat: $flightPassengerSeat, flightPassengerClass: $flightPassengerClass, flightPassengers: $flightPassengers, flightNumber: $flightNumber, flightDuration: $flightDuration)';
+  final _this = this as FlightBoardingData;
+  return 'FlightBoardingData(flightBoardingNumber: ${_this
+      .flightBoardingNumber}, flightPassengerName: ${_this
+      .flightPassengerName}, flightOrigin: ${_this
+      .flightOrigin}, flightDestination: ${_this
+      .flightDestination}, flightDepartureTime: ${_this
+      .flightDepartureTime}, flightBoardingTime: ${_this
+      .flightBoardingTime}, flightBoardingDay: ${_this
+      .flightBoardingDay}, flightArrivalTime: ${_this
+      .flightArrivalTime}, flightGate: ${_this.flightGate}, flightZone: ${_this
+      .flightZone}, flightPassengerSeat: ${_this
+      .flightPassengerSeat}, flightPassengerClass: ${_this
+      .flightPassengerClass}, flightPassengers: ${_this
+      .flightPassengers}, flightNumber: ${_this
+      .flightNumber}, flightDuration: ${_this.flightDuration})';
 }
 
 
@@ -66,7 +132,7 @@ class _$FlightBoardingDataCopyWithImpl<$Res>
 /// Create a copy of FlightBoardingData
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? flightBoardingNumber = null,Object? flightPassengerName = null,Object? flightOrigin = null,Object? flightDestination = null,Object? flightDepartureTime = null,Object? flightBoardingTime = null,Object? flightBoardingDay = null,Object? flightArrivalTime = null,Object? flightGate = null,Object? flightZone = null,Object? flightPassengerSeat = null,Object? flightPassengerClass = null,Object? flightPassengers = null,Object? flightNumber = null,Object? flightDuration = null,}) {
-  return _then(_self.copyWith(
+  return _then(FlightBoardingData(
 flightBoardingNumber: null == flightBoardingNumber ? _self.flightBoardingNumber : flightBoardingNumber // ignore: cast_nullable_to_non_nullable
 as String,flightPassengerName: null == flightPassengerName ? _self.flightPassengerName : flightPassengerName // ignore: cast_nullable_to_non_nullable
 as String,flightOrigin: null == flightOrigin ? _self.flightOrigin : flightOrigin // ignore: cast_nullable_to_non_nullable
@@ -282,12 +348,61 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _FlightBoardingData&&(identical(other.flightBoardingNumber, flightBoardingNumber) || other.flightBoardingNumber == flightBoardingNumber)&&(identical(other.flightPassengerName, flightPassengerName) || other.flightPassengerName == flightPassengerName)&&(identical(other.flightOrigin, flightOrigin) || other.flightOrigin == flightOrigin)&&(identical(other.flightDestination, flightDestination) || other.flightDestination == flightDestination)&&(identical(other.flightDepartureTime, flightDepartureTime) || other.flightDepartureTime == flightDepartureTime)&&(identical(other.flightBoardingTime, flightBoardingTime) || other.flightBoardingTime == flightBoardingTime)&&(identical(other.flightBoardingDay, flightBoardingDay) || other.flightBoardingDay == flightBoardingDay)&&(identical(other.flightArrivalTime, flightArrivalTime) || other.flightArrivalTime == flightArrivalTime)&&(identical(other.flightGate, flightGate) || other.flightGate == flightGate)&&(identical(other.flightZone, flightZone) || other.flightZone == flightZone)&&(identical(other.flightPassengerSeat, flightPassengerSeat) || other.flightPassengerSeat == flightPassengerSeat)&&(identical(other.flightPassengerClass, flightPassengerClass) || other.flightPassengerClass == flightPassengerClass)&&(identical(other.flightPassengers, flightPassengers) || other.flightPassengers == flightPassengers)&&(identical(other.flightNumber, flightNumber) || other.flightNumber == flightNumber)&&(identical(other.flightDuration, flightDuration) || other.flightDuration == flightDuration));
+  return identical(this, other) ||
+      (other.runtimeType == runtimeType && other is _FlightBoardingData &&
+          (identical(other.flightBoardingNumber, flightBoardingNumber) ||
+              other.flightBoardingNumber == flightBoardingNumber) &&
+          (identical(other.flightPassengerName, flightPassengerName) ||
+              other.flightPassengerName == flightPassengerName) &&
+          (identical(other.flightOrigin, flightOrigin) ||
+              other.flightOrigin == flightOrigin) &&
+          (identical(other.flightDestination, flightDestination) ||
+              other.flightDestination == flightDestination) &&
+          (identical(other.flightDepartureTime, flightDepartureTime) ||
+              other.flightDepartureTime == flightDepartureTime) &&
+          (identical(other.flightBoardingTime, flightBoardingTime) ||
+              other.flightBoardingTime == flightBoardingTime) &&
+          (identical(other.flightBoardingDay, flightBoardingDay) ||
+              other.flightBoardingDay == flightBoardingDay) &&
+          (identical(other.flightArrivalTime, flightArrivalTime) ||
+              other.flightArrivalTime == flightArrivalTime) &&
+          (identical(other.flightGate, flightGate) ||
+              other.flightGate == flightGate) &&
+          (identical(other.flightZone, flightZone) ||
+              other.flightZone == flightZone) &&
+          (identical(other.flightPassengerSeat, flightPassengerSeat) ||
+              other.flightPassengerSeat == flightPassengerSeat) &&
+          (identical(other.flightPassengerClass, flightPassengerClass) ||
+              other.flightPassengerClass == flightPassengerClass) &&
+          (identical(other.flightPassengers, flightPassengers) ||
+              other.flightPassengers == flightPassengers) &&
+          (identical(other.flightNumber, flightNumber) ||
+              other.flightNumber == flightNumber) &&
+          (identical(other.flightDuration, flightDuration) ||
+              other.flightDuration == flightDuration));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,flightBoardingNumber,flightPassengerName,flightOrigin,flightDestination,flightDepartureTime,flightBoardingTime,flightBoardingDay,flightArrivalTime,flightGate,flightZone,flightPassengerSeat,flightPassengerClass,flightPassengers,flightNumber,flightDuration);
+int get hashCode {
+  return Object.hash(
+      runtimeType,
+      flightBoardingNumber,
+      flightPassengerName,
+      flightOrigin,
+      flightDestination,
+      flightDepartureTime,
+      flightBoardingTime,
+      flightBoardingDay,
+      flightArrivalTime,
+      flightGate,
+      flightZone,
+      flightPassengerSeat,
+      flightPassengerClass,
+      flightPassengers,
+      flightNumber,
+      flightDuration);
+}
 
 @override
 String toString() {
@@ -387,16 +502,30 @@ $AirportCopyWith<Airport> get copyWith => _$AirportCopyWithImpl<Airport>(this as
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is Airport&&(identical(other.airportCode, airportCode) || other.airportCode == airportCode)&&(identical(other.airportCity, airportCity) || other.airportCity == airportCity)&&(identical(other.airportAddress, airportAddress) || other.airportAddress == airportAddress));
+  final _this = this as Airport;
+  return identical(this, other) ||
+      (other.runtimeType == runtimeType && other is Airport &&
+          (identical(other.airportCode, _this.airportCode) ||
+              other.airportCode == _this.airportCode) &&
+          (identical(other.airportCity, _this.airportCity) ||
+              other.airportCity == _this.airportCity) &&
+          (identical(other.airportAddress, _this.airportAddress) ||
+              other.airportAddress == _this.airportAddress));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,airportCode,airportCity,airportAddress);
+int get hashCode {
+  final _this = this as Airport;
+  return Object.hash(
+      runtimeType, _this.airportCode, _this.airportCity, _this.airportAddress);
+}
 
 @override
 String toString() {
-  return 'Airport(airportCode: $airportCode, airportCity: $airportCity, airportAddress: $airportAddress)';
+  final _this = this as Airport;
+  return 'Airport(airportCode: ${_this.airportCode}, airportCity: ${_this
+      .airportCity}, airportAddress: ${_this.airportAddress})';
 }
 
 
@@ -425,7 +554,7 @@ class _$AirportCopyWithImpl<$Res>
 /// Create a copy of Airport
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? airportCode = null,Object? airportCity = null,Object? airportAddress = null,}) {
-  return _then(_self.copyWith(
+  return _then(Airport(
 airportCode: null == airportCode ? _self.airportCode : airportCode // ignore: cast_nullable_to_non_nullable
 as String,airportCity: null == airportCity ? _self.airportCity : airportCity // ignore: cast_nullable_to_non_nullable
 as String,airportAddress: null == airportAddress ? _self.airportAddress : airportAddress // ignore: cast_nullable_to_non_nullable
@@ -569,8 +698,8 @@ return $default(_that.airportCode,_that.airportCity,_that.airportAddress);case _
 /// @nodoc
 @JsonSerializable()
 
-class _Airport implements Airport {
-  const _Airport({required this.airportCode, required this.airportCity, required this.airportAddress});
+class _Airport extends Airport {
+  const _Airport({required this.airportCode, required this.airportCity, required this.airportAddress}): super._();
   factory _Airport.fromJson(Map<String, dynamic> json) => _$AirportFromJson(json);
 
 @override final  String airportCode;
@@ -590,12 +719,21 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Airport&&(identical(other.airportCode, airportCode) || other.airportCode == airportCode)&&(identical(other.airportCity, airportCity) || other.airportCity == airportCity)&&(identical(other.airportAddress, airportAddress) || other.airportAddress == airportAddress));
+  return identical(this, other) ||
+      (other.runtimeType == runtimeType && other is _Airport &&
+          (identical(other.airportCode, airportCode) ||
+              other.airportCode == airportCode) &&
+          (identical(other.airportCity, airportCity) ||
+              other.airportCity == airportCity) &&
+          (identical(other.airportAddress, airportAddress) ||
+              other.airportAddress == airportAddress));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,airportCode,airportCity,airportAddress);
+int get hashCode {
+  return Object.hash(runtimeType, airportCode, airportCity, airportAddress);
+}
 
 @override
 String toString() {
@@ -656,16 +794,27 @@ $FlightDurationCopyWith<FlightDuration> get copyWith => _$FlightDurationCopyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is FlightDuration&&(identical(other.flightHours, flightHours) || other.flightHours == flightHours)&&(identical(other.flightMinutes, flightMinutes) || other.flightMinutes == flightMinutes));
+  final _this = this as FlightDuration;
+  return identical(this, other) ||
+      (other.runtimeType == runtimeType && other is FlightDuration &&
+          (identical(other.flightHours, _this.flightHours) ||
+              other.flightHours == _this.flightHours) &&
+          (identical(other.flightMinutes, _this.flightMinutes) ||
+              other.flightMinutes == _this.flightMinutes));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,flightHours,flightMinutes);
+int get hashCode {
+  final _this = this as FlightDuration;
+  return Object.hash(runtimeType, _this.flightHours, _this.flightMinutes);
+}
 
 @override
 String toString() {
-  return 'FlightDuration(flightHours: $flightHours, flightMinutes: $flightMinutes)';
+  final _this = this as FlightDuration;
+  return 'FlightDuration(flightHours: ${_this
+      .flightHours}, flightMinutes: ${_this.flightMinutes})';
 }
 
 
@@ -694,7 +843,7 @@ class _$FlightDurationCopyWithImpl<$Res>
 /// Create a copy of FlightDuration
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? flightHours = null,Object? flightMinutes = null,}) {
-  return _then(_self.copyWith(
+  return _then(FlightDuration(
 flightHours: null == flightHours ? _self.flightHours : flightHours // ignore: cast_nullable_to_non_nullable
 as int,flightMinutes: null == flightMinutes ? _self.flightMinutes : flightMinutes // ignore: cast_nullable_to_non_nullable
 as int,
@@ -837,8 +986,8 @@ return $default(_that.flightHours,_that.flightMinutes);case _:
 /// @nodoc
 @JsonSerializable()
 
-class _FlightDuration implements FlightDuration {
-  const _FlightDuration({required this.flightHours, required this.flightMinutes});
+class _FlightDuration extends FlightDuration {
+  const _FlightDuration({required this.flightHours, required this.flightMinutes}): super._();
   factory _FlightDuration.fromJson(Map<String, dynamic> json) => _$FlightDurationFromJson(json);
 
 @override final  int flightHours;
@@ -857,12 +1006,19 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _FlightDuration&&(identical(other.flightHours, flightHours) || other.flightHours == flightHours)&&(identical(other.flightMinutes, flightMinutes) || other.flightMinutes == flightMinutes));
+  return identical(this, other) ||
+      (other.runtimeType == runtimeType && other is _FlightDuration &&
+          (identical(other.flightHours, flightHours) ||
+              other.flightHours == flightHours) &&
+          (identical(other.flightMinutes, flightMinutes) ||
+              other.flightMinutes == flightMinutes));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,flightHours,flightMinutes);
+int get hashCode {
+  return Object.hash(runtimeType, flightHours, flightMinutes);
+}
 
 @override
 String toString() {
